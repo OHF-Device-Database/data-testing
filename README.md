@@ -168,7 +168,6 @@ each living at `traits/devices/<id>/` with `definition.jsonc` and at a minimum `
 - min / max pairs are folded into `range` traits, except where only an upper bound exists
 - `definition.jsonc` holds type, unit, bounds and option identifiers, `translations/<language>.json` holds label, description and option titles
 - a picker's `resource` states what it picks from through its `type`, which alone determines the encoding of its values: `internal` resources living in the tree (`entity-brand`, `entity-device`, `entity-category`, `trait-device`) are linked, `external` ones (`csa-vendor`, `category-ha`, `matter-device-type`) and `none` (static options) are picked by id
-- `trait-device` ids omit their entity kind (`<id>`, resolving to `traits/devices/<id>`)
 
 definition types, `$schema` omitted from the examples:
 
