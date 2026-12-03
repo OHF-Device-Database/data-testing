@@ -1,0 +1,6 @@
+{
+  "value": "Smart PoE Chime (UP Chime PoE)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

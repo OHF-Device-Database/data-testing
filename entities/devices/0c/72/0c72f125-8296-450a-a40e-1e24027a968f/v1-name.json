@@ -1,0 +1,6 @@
+{
+  "value": "ecobee Room Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

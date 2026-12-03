@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Mini DD",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

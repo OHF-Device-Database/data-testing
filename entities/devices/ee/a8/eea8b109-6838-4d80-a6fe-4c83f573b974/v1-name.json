@@ -1,0 +1,6 @@
+{
+  "value": "Smart Video Doorbell",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

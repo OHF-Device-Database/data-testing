@@ -1,0 +1,6 @@
+{
+  "value": "Hue dimmer switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

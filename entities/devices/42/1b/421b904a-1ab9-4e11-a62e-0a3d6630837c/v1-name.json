@@ -1,0 +1,6 @@
+{
+  "value": "Shutter switch with neutral",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

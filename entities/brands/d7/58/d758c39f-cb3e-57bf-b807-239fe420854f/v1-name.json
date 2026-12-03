@@ -1,0 +1,6 @@
+{
+  "value": "SmartThings",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

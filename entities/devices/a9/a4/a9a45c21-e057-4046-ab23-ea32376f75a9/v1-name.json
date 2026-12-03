@@ -1,0 +1,6 @@
+{
+  "value": "motion_sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

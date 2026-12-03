@@ -1,0 +1,6 @@
+{
+  "value": "Virtual EV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

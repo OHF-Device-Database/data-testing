@@ -1,0 +1,6 @@
+{
+  "value": "eco-dim07-zigbee",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

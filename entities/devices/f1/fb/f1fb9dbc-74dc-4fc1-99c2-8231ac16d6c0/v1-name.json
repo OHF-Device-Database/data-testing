@@ -1,0 +1,6 @@
+{
+  "value": "SmartSolar MPPT VE.Can 250/70 rev2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Shelly Gas (SHGS-1)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

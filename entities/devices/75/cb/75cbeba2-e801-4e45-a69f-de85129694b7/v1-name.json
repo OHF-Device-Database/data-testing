@@ -1,0 +1,6 @@
+{
+  "value": "WebServer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

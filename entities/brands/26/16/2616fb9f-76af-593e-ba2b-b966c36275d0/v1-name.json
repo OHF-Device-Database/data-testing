@@ -1,0 +1,6 @@
+{
+  "value": "esphome-econet",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

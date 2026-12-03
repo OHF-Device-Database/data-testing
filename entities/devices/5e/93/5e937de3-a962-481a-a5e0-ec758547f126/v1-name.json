@@ -1,0 +1,6 @@
+{
+  "value": "Shock Sensor Detector",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

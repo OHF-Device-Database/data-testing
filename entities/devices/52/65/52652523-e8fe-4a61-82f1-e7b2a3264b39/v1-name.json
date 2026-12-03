@@ -1,0 +1,6 @@
+{
+  "value": "GX internal relay 3",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "cocoa_doorbell",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

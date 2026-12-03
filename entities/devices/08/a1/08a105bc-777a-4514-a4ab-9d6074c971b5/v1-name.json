@@ -1,0 +1,6 @@
+{
+  "value": "Homeowner Keypad (HomeownerKeypad)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

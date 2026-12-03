@@ -1,0 +1,6 @@
+{
+  "value": "NOW TV Smart Stick",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

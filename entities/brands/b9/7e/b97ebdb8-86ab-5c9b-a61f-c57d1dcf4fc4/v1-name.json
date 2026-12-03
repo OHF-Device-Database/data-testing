@@ -1,0 +1,6 @@
+{
+  "value": "TELINK",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

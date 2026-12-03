@@ -1,0 +1,6 @@
+{
+  "value": "Sonoff RF",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Nollie Controller Device (LEDSTRIP)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

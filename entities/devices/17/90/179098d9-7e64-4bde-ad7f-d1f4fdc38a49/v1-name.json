@@ -1,0 +1,6 @@
+{
+  "value": "Connected Energy Meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "zigbee-test",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

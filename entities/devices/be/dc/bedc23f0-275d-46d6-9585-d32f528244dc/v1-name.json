@@ -1,0 +1,6 @@
+{
+  "value": "WallDimmerMaster",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

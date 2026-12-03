@@ -1,0 +1,6 @@
+{
+  "value": "DimmerExteriorHeating",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

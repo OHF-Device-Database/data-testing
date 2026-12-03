@@ -1,0 +1,6 @@
+{
+  "value": "Smartmeter IP",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

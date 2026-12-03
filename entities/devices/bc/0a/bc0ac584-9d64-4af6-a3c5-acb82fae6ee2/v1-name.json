@@ -1,0 +1,6 @@
+{
+  "value": "Espressif ESP32 Dev Module",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

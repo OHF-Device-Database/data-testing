@@ -1,0 +1,6 @@
+{
+  "value": "BTHome sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Smart Hose Timer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

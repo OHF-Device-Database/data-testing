@@ -1,0 +1,6 @@
+{
+  "value": "Foscam",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "NZXT Hue 2 Device (LEDSTRIP)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

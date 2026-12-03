@@ -1,0 +1,6 @@
+{
+  "value": "voice-assistant",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

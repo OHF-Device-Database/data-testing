@@ -1,0 +1,6 @@
+{
+  "value": "CO2_Sensor_SCO2-1S",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

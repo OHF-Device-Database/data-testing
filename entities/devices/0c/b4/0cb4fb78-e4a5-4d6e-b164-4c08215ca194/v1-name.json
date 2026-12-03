@@ -1,0 +1,6 @@
+{
+  "value": "zone",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

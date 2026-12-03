@@ -1,0 +1,6 @@
+{
+  "value": "Aqara_IPC",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

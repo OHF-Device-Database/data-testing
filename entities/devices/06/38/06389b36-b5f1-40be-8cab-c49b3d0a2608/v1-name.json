@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Filament Amber",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

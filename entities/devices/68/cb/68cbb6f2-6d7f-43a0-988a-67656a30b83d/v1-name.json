@@ -1,0 +1,6 @@
+{
+  "value": "Occupancy sensor (SNZB-03P)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Led strip T1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

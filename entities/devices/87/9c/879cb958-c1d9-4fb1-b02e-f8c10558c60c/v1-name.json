@@ -1,0 +1,6 @@
+{
+  "value": "Generic Temperature Input",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

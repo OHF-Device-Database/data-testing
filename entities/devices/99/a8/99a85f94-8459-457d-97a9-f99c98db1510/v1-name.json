@@ -1,0 +1,6 @@
+{
+  "value": "Lifx Lights",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

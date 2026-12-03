@@ -1,0 +1,6 @@
+{
+  "value": "RPi MQTT Monitor 1.2.3",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

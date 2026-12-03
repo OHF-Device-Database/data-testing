@@ -1,0 +1,6 @@
+{
+  "value": "Dimmer US",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Smart Wi-Fi Light Switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

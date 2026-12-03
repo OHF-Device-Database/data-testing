@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:water-heater",
+    "entity:category:cover"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

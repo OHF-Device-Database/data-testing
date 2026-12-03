@@ -1,0 +1,6 @@
+{
+  "value": "Panel-NonDimmable",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

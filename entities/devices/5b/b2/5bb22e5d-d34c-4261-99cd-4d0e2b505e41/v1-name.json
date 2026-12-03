@@ -1,0 +1,6 @@
+{
+  "value": "esphome-miot",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Panic button",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:bulb",
+    "entity:category:metering"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

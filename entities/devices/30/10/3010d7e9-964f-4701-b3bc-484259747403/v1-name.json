@@ -1,0 +1,6 @@
+{
+  "value": "Satellite1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

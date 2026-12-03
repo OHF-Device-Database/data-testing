@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (PAR16 TW Z3)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

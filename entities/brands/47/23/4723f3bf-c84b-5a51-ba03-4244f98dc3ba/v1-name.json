@@ -1,0 +1,6 @@
+{
+  "value": "switchbot",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Virtual temperature sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

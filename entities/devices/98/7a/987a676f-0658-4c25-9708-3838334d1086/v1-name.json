@@ -1,0 +1,6 @@
+{
+  "value": "LSC Smart Plug",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

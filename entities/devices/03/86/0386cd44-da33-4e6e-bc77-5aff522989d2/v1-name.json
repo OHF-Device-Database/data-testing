@@ -1,0 +1,6 @@
+{
+  "value": "Smart Door/Window Sensors",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

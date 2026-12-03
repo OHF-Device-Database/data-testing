@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (TRADFRI bulb E26 WS globe 1100l)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

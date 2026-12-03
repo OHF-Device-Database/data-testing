@@ -1,0 +1,6 @@
+{
+  "value": "PLATFORMIO_ESP8285",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

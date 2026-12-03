@@ -1,0 +1,6 @@
+{
+  "value": "Thermostat Somfy System (63)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

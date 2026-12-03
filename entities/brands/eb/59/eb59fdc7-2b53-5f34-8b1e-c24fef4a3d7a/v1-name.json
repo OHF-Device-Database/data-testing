@@ -1,0 +1,6 @@
+{
+  "value": "The Home Remote",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Generic heater",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Tapo Smart Wi-Fi Door Lock",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

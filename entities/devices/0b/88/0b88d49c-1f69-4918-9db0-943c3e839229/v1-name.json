@@ -1,0 +1,6 @@
+{
+  "value": "HUMIDITY",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

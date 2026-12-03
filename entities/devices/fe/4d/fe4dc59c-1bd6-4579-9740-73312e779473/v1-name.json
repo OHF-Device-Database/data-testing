@@ -1,0 +1,6 @@
+{
+  "value": "Flume Smart Water Monitor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

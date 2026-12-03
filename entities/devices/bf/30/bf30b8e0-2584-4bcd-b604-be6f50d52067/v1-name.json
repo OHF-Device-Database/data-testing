@@ -1,0 +1,6 @@
+{
+  "value": "Foxtel Now box",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

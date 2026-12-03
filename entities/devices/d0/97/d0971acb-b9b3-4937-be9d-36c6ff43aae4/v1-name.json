@@ -1,0 +1,6 @@
+{
+  "value": "Sonoff POWR3",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

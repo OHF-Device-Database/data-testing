@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (Classic B40 TW - LIGHTIFY)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

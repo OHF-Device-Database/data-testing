@@ -1,0 +1,6 @@
+{
+  "value": "my-PV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

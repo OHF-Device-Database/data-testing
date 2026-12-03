@@ -1,0 +1,6 @@
+{
+  "value": "Shelly Bulb RGBW (SHCB-1)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

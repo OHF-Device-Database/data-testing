@@ -1,0 +1,6 @@
+{
+  "value": "RollerShutter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Envoy",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

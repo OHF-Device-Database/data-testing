@@ -1,0 +1,6 @@
+{
+  "value": "SYMFONISK Sound Controller",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

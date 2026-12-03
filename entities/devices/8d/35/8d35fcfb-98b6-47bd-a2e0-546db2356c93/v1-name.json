@@ -1,0 +1,6 @@
+{
+  "value": "Hue outdoor spot (LCS001)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Tibber Pulse",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

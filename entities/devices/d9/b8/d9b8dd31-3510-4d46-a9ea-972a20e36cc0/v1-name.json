@@ -1,0 +1,6 @@
+{
+  "value": "LIGHTIFY A19 ON/OFF/DIM",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Smart Thermostat Gateway",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

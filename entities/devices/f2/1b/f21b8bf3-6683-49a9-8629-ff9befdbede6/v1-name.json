@@ -1,0 +1,6 @@
+{
+  "value": "m5stack-core-esp32",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

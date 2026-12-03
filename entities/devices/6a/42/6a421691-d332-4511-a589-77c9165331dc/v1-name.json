@@ -1,0 +1,6 @@
+{
+  "value": "Powerwall 2, Tesla Backup Gateway 2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

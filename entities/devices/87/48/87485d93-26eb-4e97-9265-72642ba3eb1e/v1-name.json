@@ -1,0 +1,6 @@
+{
+  "value": "ATW zone device",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

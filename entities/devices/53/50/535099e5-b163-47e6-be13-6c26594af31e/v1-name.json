@@ -1,0 +1,6 @@
+{
+  "value": "Doorbell_hub",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

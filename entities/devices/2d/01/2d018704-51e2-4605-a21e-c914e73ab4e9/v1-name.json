@@ -1,0 +1,6 @@
+{
+  "value": "hp_cam_v2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

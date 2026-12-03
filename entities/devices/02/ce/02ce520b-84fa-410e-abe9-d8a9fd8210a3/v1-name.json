@@ -1,0 +1,6 @@
+{
+  "value": "Controller RGB/WW/CW (0x25)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

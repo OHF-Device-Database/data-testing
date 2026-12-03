@@ -1,0 +1,6 @@
+{
+  "value": "Color Bulb",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

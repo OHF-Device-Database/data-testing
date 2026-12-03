@@ -1,0 +1,6 @@
+{
+  "value": "Ecodan ESPHome Heatpump",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

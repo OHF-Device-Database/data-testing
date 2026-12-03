@@ -1,0 +1,6 @@
+{
+  "value": "S0 Meter at inverter 1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

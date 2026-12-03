@@ -1,0 +1,6 @@
+{
+  "value": "Sonoff ZHABridge",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

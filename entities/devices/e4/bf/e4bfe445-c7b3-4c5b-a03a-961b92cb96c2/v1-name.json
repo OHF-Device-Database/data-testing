@@ -1,0 +1,6 @@
+{
+  "value": "AlarmPanel [ESP8266]",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "muino-water-meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

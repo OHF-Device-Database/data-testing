@@ -1,0 +1,6 @@
+{
+  "value": "BL1-ALL-LED",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

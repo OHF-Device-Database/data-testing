@@ -1,0 +1,6 @@
+{
+  "value": "Generic Tank Input",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

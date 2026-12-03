@@ -1,0 +1,6 @@
+{
+  "value": "Aura Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

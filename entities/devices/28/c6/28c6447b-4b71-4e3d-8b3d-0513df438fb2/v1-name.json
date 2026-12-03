@@ -1,0 +1,6 @@
+{
+  "value": "Hue wall switch (ROM002)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "AC System",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

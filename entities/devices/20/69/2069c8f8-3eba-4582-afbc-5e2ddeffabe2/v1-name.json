@@ -1,0 +1,6 @@
+{
+  "value": "Price Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

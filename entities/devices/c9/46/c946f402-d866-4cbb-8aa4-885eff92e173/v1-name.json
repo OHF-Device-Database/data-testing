@@ -1,0 +1,6 @@
+{
+  "value": "HeatingSystem (SomfyThermostat)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

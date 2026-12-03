@@ -1,0 +1,6 @@
+{
+  "value": "BatterySense",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

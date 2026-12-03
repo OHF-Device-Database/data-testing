@@ -1,0 +1,6 @@
+{
+  "value": "DoorLock",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

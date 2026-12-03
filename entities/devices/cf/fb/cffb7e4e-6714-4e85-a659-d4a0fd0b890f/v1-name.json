@@ -1,0 +1,6 @@
+{
+  "value": "lumi.sensor_smoke.acn03",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

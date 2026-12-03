@@ -1,0 +1,6 @@
+{
+  "value": "zones_system_controller",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

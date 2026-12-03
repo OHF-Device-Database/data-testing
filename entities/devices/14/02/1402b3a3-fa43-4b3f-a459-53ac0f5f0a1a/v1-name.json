@@ -1,0 +1,6 @@
+{
+  "value": "Sonoff T1 3CH",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

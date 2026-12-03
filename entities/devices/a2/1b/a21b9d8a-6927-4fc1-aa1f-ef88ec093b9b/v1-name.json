@@ -1,0 +1,6 @@
+{
+  "value": "Hue light (ON/OFF)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

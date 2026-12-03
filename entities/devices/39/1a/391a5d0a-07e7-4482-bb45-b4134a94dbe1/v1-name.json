@@ -1,0 +1,6 @@
+{
+  "value": "EUR_AIRQUALITY",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

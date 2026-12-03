@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance luster",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

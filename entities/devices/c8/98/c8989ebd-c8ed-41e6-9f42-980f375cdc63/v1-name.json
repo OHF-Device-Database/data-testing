@@ -1,0 +1,6 @@
+{
+  "value": "UP Air Quality (UP-AirQuality)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

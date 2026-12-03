@@ -1,0 +1,6 @@
+{
+  "value": "leakSMART Water Sensor V2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

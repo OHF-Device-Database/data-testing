@@ -1,0 +1,6 @@
+{
+  "value": "Smart WiFi Chime (UP Chime)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

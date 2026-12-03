@@ -1,0 +1,6 @@
+{
+  "value": "HmIP-Heating-Group",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

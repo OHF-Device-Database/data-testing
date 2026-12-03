@@ -1,0 +1,6 @@
+{
+  "value": "Hue color spot",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

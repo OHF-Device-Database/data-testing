@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Spot",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

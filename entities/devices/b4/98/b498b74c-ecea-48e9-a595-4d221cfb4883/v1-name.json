@@ -1,0 +1,6 @@
+{
+  "value": "Climate Sensor W100",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

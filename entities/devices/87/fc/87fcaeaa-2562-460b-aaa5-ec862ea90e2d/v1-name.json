@@ -1,0 +1,6 @@
+{
+  "value": "Air Conditioner (AC)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

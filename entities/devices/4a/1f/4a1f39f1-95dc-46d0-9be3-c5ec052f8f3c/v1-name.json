@@ -1,0 +1,6 @@
+{
+  "value": "Hue motion sensor (SML003)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

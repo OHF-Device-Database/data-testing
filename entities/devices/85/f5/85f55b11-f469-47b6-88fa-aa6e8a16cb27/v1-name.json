@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI SHORTCUT Button",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

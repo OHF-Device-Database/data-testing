@@ -1,0 +1,6 @@
+{
+  "value": "Hue Lightstrip Solo",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

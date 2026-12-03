@@ -1,0 +1,6 @@
+{
+  "value": "Z-Wave.Me",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

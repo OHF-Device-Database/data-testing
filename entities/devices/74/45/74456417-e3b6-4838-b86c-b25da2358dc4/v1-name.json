@@ -1,0 +1,6 @@
+{
+  "value": "PowerOutlet",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

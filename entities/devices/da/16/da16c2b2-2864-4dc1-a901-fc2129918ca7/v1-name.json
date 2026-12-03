@@ -1,0 +1,6 @@
+{
+  "value": "KOSTAL Smart Energy Meter G2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

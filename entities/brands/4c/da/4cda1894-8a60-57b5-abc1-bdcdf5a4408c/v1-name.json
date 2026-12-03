@@ -1,0 +1,6 @@
+{
+  "value": "Danfoss",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

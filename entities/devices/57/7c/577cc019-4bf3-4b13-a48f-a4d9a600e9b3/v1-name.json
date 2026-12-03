@@ -1,0 +1,6 @@
+{
+  "value": "None (FanSpeed)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

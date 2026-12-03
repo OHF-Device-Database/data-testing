@@ -1,0 +1,6 @@
+{
+  "value": "Shelly energy meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

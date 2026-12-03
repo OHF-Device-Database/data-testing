@@ -1,0 +1,6 @@
+{
+  "value": "Hue tap switch (ZGPSWITCH)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

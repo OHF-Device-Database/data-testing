@@ -1,0 +1,6 @@
+{
+  "value": "Endpoint",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

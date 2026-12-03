@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance lamp (LTA015)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

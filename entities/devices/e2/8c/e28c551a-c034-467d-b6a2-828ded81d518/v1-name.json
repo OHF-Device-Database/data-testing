@@ -1,0 +1,6 @@
+{
+  "value": "Shelly Dimmer 2 (SHDM-2)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

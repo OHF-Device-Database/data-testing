@@ -1,0 +1,6 @@
+{
+  "value": "Hardware Bridge",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

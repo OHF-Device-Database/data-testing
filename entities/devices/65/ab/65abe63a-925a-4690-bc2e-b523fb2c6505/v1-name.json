@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Tube",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

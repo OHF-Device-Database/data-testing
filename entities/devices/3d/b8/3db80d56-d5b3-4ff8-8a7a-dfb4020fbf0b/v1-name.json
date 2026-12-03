@@ -1,0 +1,6 @@
+{
+  "value": "SOMFY RMS42",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

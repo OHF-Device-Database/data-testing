@@ -1,0 +1,6 @@
+{
+  "value": "Teltonika TRB5XX",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

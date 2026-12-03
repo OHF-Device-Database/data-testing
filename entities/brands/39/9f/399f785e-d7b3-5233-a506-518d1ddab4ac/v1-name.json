@@ -1,0 +1,6 @@
+{
+  "value": "ZigBee/CCT",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Squeezebox Radio",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

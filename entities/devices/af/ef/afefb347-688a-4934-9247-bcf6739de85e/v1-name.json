@@ -1,0 +1,6 @@
+{
+  "value": "Reolink Floodlight WiFi",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

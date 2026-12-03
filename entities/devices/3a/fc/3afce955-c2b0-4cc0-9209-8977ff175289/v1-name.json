@@ -1,0 +1,6 @@
+{
+  "value": "Double gangs remote switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

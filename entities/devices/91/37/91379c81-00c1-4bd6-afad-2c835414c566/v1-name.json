@@ -1,0 +1,6 @@
+{
+  "value": "RRD-6D-XX (WallDimmer)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

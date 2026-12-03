@@ -1,0 +1,6 @@
+{
+  "value": "NodeMCU-32S",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

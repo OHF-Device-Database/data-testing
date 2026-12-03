@@ -1,0 +1,6 @@
+{
+  "value": "Konnected Alarm Panel Pro",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

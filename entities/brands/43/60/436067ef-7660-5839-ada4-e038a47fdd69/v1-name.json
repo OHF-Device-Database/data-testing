@@ -1,0 +1,6 @@
+{
+  "value": "KNX",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

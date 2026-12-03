@@ -1,0 +1,6 @@
+{
+  "value": "esp32-poe",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

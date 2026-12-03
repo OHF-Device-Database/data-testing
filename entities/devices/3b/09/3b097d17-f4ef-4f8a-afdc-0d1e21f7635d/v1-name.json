@@ -1,0 +1,6 @@
+{
+  "value": "esp32s3box",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

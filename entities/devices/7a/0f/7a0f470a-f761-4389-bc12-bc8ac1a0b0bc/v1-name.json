@@ -1,0 +1,6 @@
+{
+  "value": "Shelly Bulb (SHBLB-1)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

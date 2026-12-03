@@ -1,0 +1,6 @@
+{
+  "value": "sensor_magnet.aq2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "fronius-hybrid",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

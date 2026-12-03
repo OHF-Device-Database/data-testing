@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (CCT light)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

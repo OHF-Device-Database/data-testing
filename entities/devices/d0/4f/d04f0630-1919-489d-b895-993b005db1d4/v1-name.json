@@ -1,0 +1,6 @@
+{
+  "value": "ASKVADER on/off switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

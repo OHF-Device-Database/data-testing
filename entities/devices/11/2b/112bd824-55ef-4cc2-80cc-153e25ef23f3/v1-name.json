@@ -1,0 +1,6 @@
+{
+  "value": "eagle_outdoor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

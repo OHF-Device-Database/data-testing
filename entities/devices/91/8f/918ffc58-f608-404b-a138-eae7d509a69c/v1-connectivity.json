@@ -1,0 +1,10 @@
+{
+  "values": [
+    "matter-over-thread",
+    "bluetooth-le"
+  ],
+  "source": {
+    "kind": "database",
+    "value": "csa"
+  }
+}

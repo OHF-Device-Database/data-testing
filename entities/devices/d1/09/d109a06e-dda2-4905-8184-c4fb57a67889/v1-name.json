@@ -1,0 +1,6 @@
+{
+  "value": "plugInDimmer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Smart plug Zigbee PE",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

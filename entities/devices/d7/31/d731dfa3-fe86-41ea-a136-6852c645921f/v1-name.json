@@ -1,0 +1,6 @@
+{
+  "value": "Hue color downlight (LCT011)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

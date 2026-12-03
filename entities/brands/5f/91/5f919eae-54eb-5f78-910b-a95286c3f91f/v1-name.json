@@ -1,0 +1,6 @@
+{
+  "value": "SONOFF",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

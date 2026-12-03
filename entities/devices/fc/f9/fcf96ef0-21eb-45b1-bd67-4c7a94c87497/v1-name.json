@@ -1,0 +1,6 @@
+{
+  "value": "Dimmer switch with neutral",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

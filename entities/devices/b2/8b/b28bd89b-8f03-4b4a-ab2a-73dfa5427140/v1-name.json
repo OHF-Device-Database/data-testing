@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance light (HK-ZD-CCT-A)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

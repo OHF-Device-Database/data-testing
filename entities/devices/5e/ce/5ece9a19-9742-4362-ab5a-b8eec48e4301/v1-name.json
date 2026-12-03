@@ -1,0 +1,6 @@
+{
+  "value": "Streaming Dongle",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

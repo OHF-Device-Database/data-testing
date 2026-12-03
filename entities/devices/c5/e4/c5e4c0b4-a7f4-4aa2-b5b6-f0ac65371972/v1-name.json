@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance downlight (LTB003)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

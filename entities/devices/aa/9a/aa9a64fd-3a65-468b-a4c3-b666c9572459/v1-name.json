@@ -1,0 +1,6 @@
+{
+  "value": "lifx_candle",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

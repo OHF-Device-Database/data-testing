@@ -1,0 +1,6 @@
+{
+  "value": "roborock.vacuum.a104",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

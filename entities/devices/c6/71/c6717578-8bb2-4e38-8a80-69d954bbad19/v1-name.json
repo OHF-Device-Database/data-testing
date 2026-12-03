@@ -1,0 +1,6 @@
+{
+  "value": "Dry contact relay",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

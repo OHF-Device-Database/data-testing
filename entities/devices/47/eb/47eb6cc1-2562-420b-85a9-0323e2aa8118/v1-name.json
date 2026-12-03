@@ -1,0 +1,6 @@
+{
+  "value": "ZigbeeContactSwitch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

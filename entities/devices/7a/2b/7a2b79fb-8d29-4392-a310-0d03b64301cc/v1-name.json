@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance ceiling (LTC001)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

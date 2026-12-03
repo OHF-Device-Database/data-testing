@@ -1,0 +1,6 @@
+{
+  "value": "Raumfeld Connector",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (HK-LN-DIM-A)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

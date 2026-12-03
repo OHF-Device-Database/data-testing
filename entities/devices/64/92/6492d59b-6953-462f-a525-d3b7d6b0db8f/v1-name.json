@@ -1,0 +1,6 @@
+{
+  "value": "COSmokeSensor (YS7A01-UC)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

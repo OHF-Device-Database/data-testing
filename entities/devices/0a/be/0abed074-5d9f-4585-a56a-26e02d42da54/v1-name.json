@@ -1,0 +1,6 @@
+{
+  "value": "Smart Plug V3",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

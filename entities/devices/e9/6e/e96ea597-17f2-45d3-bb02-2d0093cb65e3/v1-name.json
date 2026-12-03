@@ -1,0 +1,6 @@
+{
+  "value": "SmartTV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "OnOff (StatelessOnOff)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "D/W SENSOR",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

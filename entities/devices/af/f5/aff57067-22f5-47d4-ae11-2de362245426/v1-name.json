@@ -1,0 +1,6 @@
+{
+  "value": "ZHA-PirSensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

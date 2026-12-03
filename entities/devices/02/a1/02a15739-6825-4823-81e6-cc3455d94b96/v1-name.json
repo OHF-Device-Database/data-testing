@@ -1,0 +1,6 @@
+{
+  "value": "home-assistant-glow",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

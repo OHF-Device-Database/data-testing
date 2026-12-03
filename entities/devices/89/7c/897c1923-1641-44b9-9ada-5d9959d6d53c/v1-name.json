@@ -1,0 +1,6 @@
+{
+  "value": "esphome-zehnder-comfoair",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

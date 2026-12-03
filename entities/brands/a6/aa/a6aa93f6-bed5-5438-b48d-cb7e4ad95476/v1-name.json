@@ -1,0 +1,6 @@
+{
+  "value": "WeatherFlow",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

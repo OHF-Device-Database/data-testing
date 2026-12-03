@@ -1,0 +1,6 @@
+{
+  "value": "kWh Meter 3-phase (SDM630-wifi)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

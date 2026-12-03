@@ -1,0 +1,6 @@
+{
+  "value": "RGBW",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "lumi.sensor_natgas",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

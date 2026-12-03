@@ -1,0 +1,6 @@
+{
+  "value": "KNX Dimmer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

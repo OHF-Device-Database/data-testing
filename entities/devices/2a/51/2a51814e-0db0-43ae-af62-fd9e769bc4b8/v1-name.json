@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI remote control",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI bulb GU10 WW 380lm",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

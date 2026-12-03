@@ -1,0 +1,6 @@
+{
+  "value": "VRF01",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

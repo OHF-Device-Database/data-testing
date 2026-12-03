@@ -1,0 +1,6 @@
+{
+  "value": "bosch_ebike_ldi",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

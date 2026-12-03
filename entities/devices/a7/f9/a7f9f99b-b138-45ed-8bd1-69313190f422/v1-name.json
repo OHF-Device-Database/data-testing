@@ -1,0 +1,6 @@
+{
+  "value": "atom-echo-wake-word-voice-assistant",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

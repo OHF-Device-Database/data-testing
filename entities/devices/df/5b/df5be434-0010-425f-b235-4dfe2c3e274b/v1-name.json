@@ -1,0 +1,6 @@
+{
+  "value": "Socket Switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

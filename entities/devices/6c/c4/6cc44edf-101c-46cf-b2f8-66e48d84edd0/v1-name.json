@@ -1,0 +1,6 @@
+{
+  "value": "ntfs",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (LTW001)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "DS02S Dimmer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

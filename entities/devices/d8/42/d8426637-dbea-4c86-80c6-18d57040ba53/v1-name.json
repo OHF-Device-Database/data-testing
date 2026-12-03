@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (PAR16 DIM Z3)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

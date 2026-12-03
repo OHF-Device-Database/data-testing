@@ -1,0 +1,6 @@
+{
+  "value": "1Gang Switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

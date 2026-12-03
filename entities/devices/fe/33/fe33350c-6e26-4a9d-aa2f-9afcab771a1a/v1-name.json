@@ -1,0 +1,6 @@
+{
+  "value": "One Touch Hub",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

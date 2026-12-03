@@ -1,0 +1,6 @@
+{
+  "value": "SerialBattery(JKBMS PB Model)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

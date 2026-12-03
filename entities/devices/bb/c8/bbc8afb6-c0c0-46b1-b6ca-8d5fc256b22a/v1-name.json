@@ -1,0 +1,6 @@
+{
+  "value": "Stick Up Cam Battery",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

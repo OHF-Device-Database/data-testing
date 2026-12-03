@@ -1,0 +1,6 @@
+{
+  "value": "RTH2_BAT",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

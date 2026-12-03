@@ -1,0 +1,6 @@
+{
+  "value": "Tesla",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Strip Light",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

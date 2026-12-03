@@ -1,0 +1,6 @@
+{
+  "value": "Glow Smart Meter IHD",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

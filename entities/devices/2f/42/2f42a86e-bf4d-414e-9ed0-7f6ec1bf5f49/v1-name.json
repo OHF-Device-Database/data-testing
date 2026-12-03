@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (B40 DIM Z3)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

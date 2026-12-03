@@ -1,0 +1,6 @@
+{
+  "value": "Google Home Speaker",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

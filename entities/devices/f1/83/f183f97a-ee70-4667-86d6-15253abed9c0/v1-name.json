@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI bulb E12 CWS globe 800lm",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

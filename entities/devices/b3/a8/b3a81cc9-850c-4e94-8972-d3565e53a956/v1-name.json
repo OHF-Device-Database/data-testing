@@ -1,0 +1,6 @@
+{
+  "value": "FreeBSD router",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

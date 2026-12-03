@@ -1,0 +1,6 @@
+{
+  "value": "HeatingSystem (ValveHeatingTemperatureInterface)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

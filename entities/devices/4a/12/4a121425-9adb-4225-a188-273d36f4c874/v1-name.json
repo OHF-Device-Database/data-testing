@@ -1,0 +1,6 @@
+{
+  "value": "Hue color lamp (LCA001)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

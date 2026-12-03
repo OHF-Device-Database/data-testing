@@ -1,0 +1,6 @@
+{
+  "value": "TV Box",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

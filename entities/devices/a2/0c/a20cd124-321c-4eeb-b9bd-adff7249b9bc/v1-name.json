@@ -1,0 +1,6 @@
+{
+  "value": "Hue tap dial switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

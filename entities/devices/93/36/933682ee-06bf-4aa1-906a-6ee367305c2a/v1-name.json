@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (PAR16 50 TW)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

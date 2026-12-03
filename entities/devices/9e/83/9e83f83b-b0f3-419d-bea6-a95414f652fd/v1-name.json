@@ -1,0 +1,6 @@
+{
+  "value": "REOLINK Reolink Video Doorbell PoE",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "shutter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

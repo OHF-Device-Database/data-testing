@@ -1,0 +1,6 @@
+{
+  "value": "Sonoff Touch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

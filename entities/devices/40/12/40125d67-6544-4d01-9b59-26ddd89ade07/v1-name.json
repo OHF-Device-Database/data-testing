@@ -1,0 +1,6 @@
+{
+  "value": "Smart-UPS SRT",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

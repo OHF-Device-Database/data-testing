@@ -1,0 +1,6 @@
+{
+  "value": "Hue motion sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

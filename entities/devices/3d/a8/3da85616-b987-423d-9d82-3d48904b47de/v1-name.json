@@ -1,0 +1,6 @@
+{
+  "value": "soil-moisture-monitor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

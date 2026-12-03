@@ -1,0 +1,6 @@
+{
+  "value": "Plug-In Battery (HWE-BAT)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Virtual PV inverter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

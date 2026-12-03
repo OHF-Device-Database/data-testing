@@ -1,0 +1,6 @@
+{
+  "value": "tempSensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

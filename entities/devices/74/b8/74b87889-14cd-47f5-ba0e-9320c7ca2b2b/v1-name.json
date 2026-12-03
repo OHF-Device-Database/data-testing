@@ -1,0 +1,6 @@
+{
+  "value": "BYD Premium LV battery",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

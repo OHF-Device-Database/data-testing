@@ -1,0 +1,6 @@
+{
+  "value": "Tracked device",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "On/Off light (01MINIZB)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

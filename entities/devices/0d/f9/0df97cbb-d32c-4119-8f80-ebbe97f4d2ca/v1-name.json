@@ -1,0 +1,6 @@
+{
+  "value": "Connected Latching Relay",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Controller Dimmable (0x41)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

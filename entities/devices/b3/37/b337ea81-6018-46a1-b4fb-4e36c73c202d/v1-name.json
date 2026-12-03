@@ -1,0 +1,6 @@
+{
+  "value": "HiSmart TV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Air Purifier Table PM2.5",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "ThermoPro",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

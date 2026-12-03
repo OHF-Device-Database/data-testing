@@ -1,0 +1,6 @@
+{
+  "value": "Athom Presence Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

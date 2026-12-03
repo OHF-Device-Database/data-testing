@@ -1,0 +1,6 @@
+{
+  "value": "ultimatesensor_mini",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

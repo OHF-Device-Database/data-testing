@@ -1,0 +1,6 @@
+{
+  "value": "Virtual AC load",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

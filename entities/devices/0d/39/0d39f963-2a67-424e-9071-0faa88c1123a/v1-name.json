@@ -1,0 +1,6 @@
+{
+  "value": "Carlo Gavazzi EM24 Ethernet Energy Meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

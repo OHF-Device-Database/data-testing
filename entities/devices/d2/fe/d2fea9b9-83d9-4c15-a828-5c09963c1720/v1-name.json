@@ -1,0 +1,6 @@
+{
+  "value": "Hue color light (ZB-CL01)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

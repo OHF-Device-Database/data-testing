@@ -1,0 +1,6 @@
+{
+  "value": "AC Battery",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "btrfs",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

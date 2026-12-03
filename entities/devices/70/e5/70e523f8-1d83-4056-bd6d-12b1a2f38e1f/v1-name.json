@@ -1,0 +1,6 @@
+{
+  "value": "Body Scan",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

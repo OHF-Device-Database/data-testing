@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI open/close remote",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

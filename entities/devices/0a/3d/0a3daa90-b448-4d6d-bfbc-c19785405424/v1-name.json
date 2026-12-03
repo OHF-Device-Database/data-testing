@@ -1,0 +1,6 @@
+{
+  "value": "Hue light (ZG302-BOX-RELAY)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

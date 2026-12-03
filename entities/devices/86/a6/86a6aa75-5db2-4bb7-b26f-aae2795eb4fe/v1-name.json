@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (Tibea TW Z3)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

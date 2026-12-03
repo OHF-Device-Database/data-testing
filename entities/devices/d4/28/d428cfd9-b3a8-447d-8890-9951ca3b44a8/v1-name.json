@@ -1,0 +1,6 @@
+{
+  "value": "Philips hue (BSB002)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

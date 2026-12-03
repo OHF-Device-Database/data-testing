@@ -1,0 +1,6 @@
+{
+  "value": "DS18B20",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Shelly 1PM Gen4 (S4SW-001P16EU)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

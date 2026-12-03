@@ -1,0 +1,6 @@
+{
+  "value": "remote",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

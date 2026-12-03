@@ -1,0 +1,6 @@
+{
+  "value": "Gateway: ZNDMWG03LM, ZNDMWG02LM, YTC4044GL, lumi.gateway.mgl03",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

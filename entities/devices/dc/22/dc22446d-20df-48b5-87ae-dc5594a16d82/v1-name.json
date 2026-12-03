@@ -1,0 +1,6 @@
+{
+  "value": "Connected outlet",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

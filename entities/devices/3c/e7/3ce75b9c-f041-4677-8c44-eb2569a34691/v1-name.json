@@ -1,0 +1,6 @@
+{
+  "value": "hcpbridge_e4",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

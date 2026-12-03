@@ -1,0 +1,6 @@
+{
+  "value": "raspiaudio",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

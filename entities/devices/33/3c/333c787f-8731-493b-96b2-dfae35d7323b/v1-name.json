@@ -1,0 +1,6 @@
+{
+  "value": "Bulb white+color",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

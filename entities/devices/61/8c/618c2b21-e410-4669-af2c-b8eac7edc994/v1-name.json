@@ -1,0 +1,6 @@
+{
+  "value": "THSensor (YS8014-UC)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

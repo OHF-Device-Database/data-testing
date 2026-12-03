@@ -1,0 +1,6 @@
+{
+  "value": "Onvif Cardinal",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

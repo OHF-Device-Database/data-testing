@@ -1,0 +1,6 @@
+{
+  "value": "Envoy, phases: 2, phase mode: split, production CT",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

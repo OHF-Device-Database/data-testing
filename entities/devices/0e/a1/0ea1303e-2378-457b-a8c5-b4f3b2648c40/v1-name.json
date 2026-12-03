@@ -1,0 +1,6 @@
+{
+  "value": "Smart Outdoor Module",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

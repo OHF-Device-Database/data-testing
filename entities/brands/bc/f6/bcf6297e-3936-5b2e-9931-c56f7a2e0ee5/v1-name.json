@@ -1,0 +1,6 @@
+{
+  "value": "Fronius",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

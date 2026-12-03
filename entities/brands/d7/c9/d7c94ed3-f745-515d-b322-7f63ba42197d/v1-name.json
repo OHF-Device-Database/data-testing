@@ -1,0 +1,6 @@
+{
+  "value": "Current Products",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

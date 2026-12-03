@@ -1,0 +1,6 @@
+{
+  "value": "Shelly EM",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

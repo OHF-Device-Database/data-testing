@@ -1,0 +1,6 @@
+{
+  "value": "Tasmota",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Light_Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

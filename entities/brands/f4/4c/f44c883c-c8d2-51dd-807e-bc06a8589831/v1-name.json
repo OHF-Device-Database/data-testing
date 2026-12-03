@@ -1,0 +1,6 @@
+{
+  "value": "BleBox",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

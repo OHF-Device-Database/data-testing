@@ -1,0 +1,6 @@
+{
+  "value": "Smart Radiator Thermostat",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (ZLL-DimmableLigh)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

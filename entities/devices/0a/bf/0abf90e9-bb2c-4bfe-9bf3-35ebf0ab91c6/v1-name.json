@@ -1,0 +1,6 @@
+{
+  "value": "UPS HID",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

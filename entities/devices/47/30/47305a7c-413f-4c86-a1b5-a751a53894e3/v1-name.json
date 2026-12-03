@@ -1,0 +1,6 @@
+{
+  "value": "30A Breaker",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Shelly DALI Dimmer Gen3 (S3DM-0A1WW)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Extended color light (PAR16 RGBW T)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

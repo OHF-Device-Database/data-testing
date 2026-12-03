@@ -1,0 +1,6 @@
+{
+  "value": "Tapo C100",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

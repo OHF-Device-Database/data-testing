@@ -1,0 +1,6 @@
+{
+  "value": "Hue color light (HK-ZD-RGB-A)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

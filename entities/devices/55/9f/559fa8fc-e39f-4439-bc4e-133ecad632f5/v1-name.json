@@ -1,0 +1,6 @@
+{
+  "value": "Teltonika RUTC",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Energy Metering Smart Plug ESP32",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

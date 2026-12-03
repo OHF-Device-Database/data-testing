@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (TRADFRI bulb E27 opal 1000lm)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (TLSR82xx)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

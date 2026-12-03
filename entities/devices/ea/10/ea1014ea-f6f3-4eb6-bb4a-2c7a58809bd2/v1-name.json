@@ -1,0 +1,6 @@
+{
+  "value": "Spotlight Cam Battery",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

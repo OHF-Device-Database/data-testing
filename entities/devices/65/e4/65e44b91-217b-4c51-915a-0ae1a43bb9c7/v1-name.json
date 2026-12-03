@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI wireless dimmer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

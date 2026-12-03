@@ -1,0 +1,6 @@
+{
+  "value": "Smart-Battery",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

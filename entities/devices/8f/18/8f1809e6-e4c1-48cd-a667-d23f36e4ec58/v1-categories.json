@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:air-quality-sensor",
+    "entity:category:environment-sensor"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "waermeleser",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Panel Heater",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

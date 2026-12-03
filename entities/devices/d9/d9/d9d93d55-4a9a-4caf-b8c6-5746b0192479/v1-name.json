@@ -1,0 +1,6 @@
+{
+  "value": "Contact Sensor-A",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "TOWER_1000VA_120V",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

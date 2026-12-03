@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Clean",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Mobile Presence",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

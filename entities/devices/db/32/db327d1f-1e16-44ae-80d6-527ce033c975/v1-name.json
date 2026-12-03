@@ -1,0 +1,6 @@
+{
+  "value": "HK-SENSOR-CT-MINI",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

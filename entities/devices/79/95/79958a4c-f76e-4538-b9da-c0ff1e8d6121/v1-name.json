@@ -1,0 +1,6 @@
+{
+  "value": "lifx_mini_day_and_dusk",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

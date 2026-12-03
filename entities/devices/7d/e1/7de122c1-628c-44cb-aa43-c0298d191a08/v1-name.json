@@ -1,0 +1,6 @@
+{
+  "value": "BubbleUPnP Google Cast DLNA renderer (OpenHome)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

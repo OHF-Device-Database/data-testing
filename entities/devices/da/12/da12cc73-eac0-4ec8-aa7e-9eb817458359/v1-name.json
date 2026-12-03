@@ -1,0 +1,6 @@
+{
+  "value": "EV Charging Station",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

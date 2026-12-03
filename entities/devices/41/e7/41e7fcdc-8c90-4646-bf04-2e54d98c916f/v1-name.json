@@ -1,0 +1,6 @@
+{
+  "value": "HomeAssistant Discovery for OctoPrint",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

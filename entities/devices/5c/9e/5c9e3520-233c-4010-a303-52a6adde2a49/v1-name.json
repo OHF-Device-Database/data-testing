@@ -1,0 +1,6 @@
+{
+  "value": "TILT-ZWAVE5",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

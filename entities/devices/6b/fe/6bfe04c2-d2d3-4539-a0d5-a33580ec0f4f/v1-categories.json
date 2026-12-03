@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:router",
+    "entity:category:device-tracker"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

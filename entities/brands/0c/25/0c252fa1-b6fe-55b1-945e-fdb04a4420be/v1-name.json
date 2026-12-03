@@ -1,0 +1,6 @@
+{
+  "value": "Sleep Number",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

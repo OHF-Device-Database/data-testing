@@ -1,0 +1,6 @@
+{
+  "value": "philips.light.downlight",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

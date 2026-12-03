@@ -1,0 +1,6 @@
+{
+  "value": "IoTaWatt",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

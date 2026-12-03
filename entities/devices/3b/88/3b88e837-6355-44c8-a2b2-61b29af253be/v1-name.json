@@ -1,0 +1,6 @@
+{
+  "value": "Shelly Valve (SHTRV-01)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

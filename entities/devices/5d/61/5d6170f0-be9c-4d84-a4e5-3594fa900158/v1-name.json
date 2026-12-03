@@ -1,0 +1,6 @@
+{
+  "value": "Battery blade",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

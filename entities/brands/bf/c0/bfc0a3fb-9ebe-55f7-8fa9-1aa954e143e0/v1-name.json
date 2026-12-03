@@ -1,0 +1,6 @@
+{
+  "value": "Victron",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

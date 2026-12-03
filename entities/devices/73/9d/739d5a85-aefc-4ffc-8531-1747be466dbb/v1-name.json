@@ -1,0 +1,6 @@
+{
+  "value": "Virtual battery",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

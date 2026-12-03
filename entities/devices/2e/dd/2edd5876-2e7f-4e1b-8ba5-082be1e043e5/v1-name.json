@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (RF 261)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

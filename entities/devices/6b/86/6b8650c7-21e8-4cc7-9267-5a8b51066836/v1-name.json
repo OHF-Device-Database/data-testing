@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Candle WW",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

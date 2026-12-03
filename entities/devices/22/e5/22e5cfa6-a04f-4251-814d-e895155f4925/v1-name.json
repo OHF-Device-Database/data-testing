@@ -1,0 +1,6 @@
+{
+  "value": "TimedOnOffLight",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

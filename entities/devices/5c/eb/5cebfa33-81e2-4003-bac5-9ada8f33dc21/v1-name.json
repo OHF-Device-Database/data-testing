@@ -1,0 +1,6 @@
+{
+  "value": "ZBLightBulb",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

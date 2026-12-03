@@ -1,0 +1,6 @@
+{
+  "value": "SMA Solar Inverter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

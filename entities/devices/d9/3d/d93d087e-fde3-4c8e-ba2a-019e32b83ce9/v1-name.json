@@ -1,0 +1,6 @@
+{
+  "value": "Hue color candle",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

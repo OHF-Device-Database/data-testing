@@ -1,0 +1,6 @@
+{
+  "value": "PVOutput",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "vulcanSmart-thermostat",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "OccupancySensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

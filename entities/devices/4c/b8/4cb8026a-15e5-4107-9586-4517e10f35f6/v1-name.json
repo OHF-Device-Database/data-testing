@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Bulb",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

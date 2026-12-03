@@ -1,0 +1,6 @@
+{
+  "value": "sengled",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

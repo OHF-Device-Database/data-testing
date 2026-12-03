@@ -1,0 +1,6 @@
+{
+  "value": "deCONZ = dresden elektronik deCONZ protocol: ConBee I/II, RaspBee I/II",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

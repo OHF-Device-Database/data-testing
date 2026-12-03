@@ -1,0 +1,6 @@
+{
+  "value": "Sensirion S",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

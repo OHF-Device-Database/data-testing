@@ -1,0 +1,6 @@
+{
+  "value": "UniFi Controller",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

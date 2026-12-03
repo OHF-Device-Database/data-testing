@@ -1,0 +1,6 @@
+{
+  "value": "Feeder",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

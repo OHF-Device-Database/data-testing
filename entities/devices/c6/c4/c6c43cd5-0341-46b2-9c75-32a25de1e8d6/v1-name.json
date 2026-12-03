@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI bulb E12 WS 450lm",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

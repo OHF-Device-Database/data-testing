@@ -1,0 +1,6 @@
+{
+  "value": "Volumio",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

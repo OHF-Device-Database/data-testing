@@ -1,0 +1,6 @@
+{
+  "value": "s3box",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

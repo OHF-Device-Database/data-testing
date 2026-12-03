@@ -1,0 +1,6 @@
+{
+  "value": "Hue secure contact sensor (SOC001)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

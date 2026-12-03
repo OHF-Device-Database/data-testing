@@ -1,0 +1,6 @@
+{
+  "value": "Pan-Tilt Indoor Cam",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

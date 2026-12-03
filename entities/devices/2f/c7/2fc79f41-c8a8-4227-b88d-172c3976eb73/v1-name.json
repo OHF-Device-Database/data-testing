@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI motion sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

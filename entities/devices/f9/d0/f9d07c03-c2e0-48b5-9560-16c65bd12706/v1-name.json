@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Spot Intl",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

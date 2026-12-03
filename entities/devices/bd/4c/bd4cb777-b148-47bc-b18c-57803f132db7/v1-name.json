@@ -1,0 +1,6 @@
+{
+  "value": "ZigbeeTempSensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

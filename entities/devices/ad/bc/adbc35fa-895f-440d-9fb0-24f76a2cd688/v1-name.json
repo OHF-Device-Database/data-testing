@@ -1,0 +1,6 @@
+{
+  "value": "Remote Control N2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

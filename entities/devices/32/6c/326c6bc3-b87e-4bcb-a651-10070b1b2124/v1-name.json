@@ -1,0 +1,6 @@
+{
+  "value": "NMEA-0183 GPS (USB0)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

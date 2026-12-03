@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Beam (38)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

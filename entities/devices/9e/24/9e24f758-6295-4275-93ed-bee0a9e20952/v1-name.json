@@ -1,0 +1,6 @@
+{
+  "value": "AUX Air Conditioner",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Smart Lock",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

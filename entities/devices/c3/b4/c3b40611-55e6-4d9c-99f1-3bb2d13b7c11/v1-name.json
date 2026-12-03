@@ -1,0 +1,6 @@
+{
+  "value": "Sensibo Air",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

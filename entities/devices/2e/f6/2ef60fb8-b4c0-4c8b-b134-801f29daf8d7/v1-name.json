@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI Light Engine",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

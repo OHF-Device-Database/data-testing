@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:climate-control",
+    "entity:category:kitchen-and-household"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

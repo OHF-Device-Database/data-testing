@@ -1,0 +1,6 @@
+{
+  "value": "Canary Connect",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

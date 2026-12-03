@@ -1,0 +1,6 @@
+{
+  "value": "Sonoff S2X",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (LEDVANCE DIM)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Plug Value",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

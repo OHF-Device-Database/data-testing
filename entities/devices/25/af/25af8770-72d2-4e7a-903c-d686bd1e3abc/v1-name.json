@@ -1,0 +1,6 @@
+{
+  "value": "Shelly RGBW2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

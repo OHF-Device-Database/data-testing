@@ -1,0 +1,6 @@
+{
+  "value": "airQ Light",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

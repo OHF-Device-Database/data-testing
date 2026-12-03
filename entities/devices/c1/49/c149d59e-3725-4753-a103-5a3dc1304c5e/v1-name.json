@@ -1,0 +1,6 @@
+{
+  "value": "Withings Blood Pressure Monitor V3",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

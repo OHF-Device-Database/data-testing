@@ -1,0 +1,6 @@
+{
+  "value": "seeed_xiao_esp32c3",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

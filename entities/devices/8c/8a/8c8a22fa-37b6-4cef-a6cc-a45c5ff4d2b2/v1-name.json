@@ -1,0 +1,6 @@
+{
+  "value": "Move ECG",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

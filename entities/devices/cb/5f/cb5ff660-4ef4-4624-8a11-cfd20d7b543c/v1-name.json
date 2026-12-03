@@ -1,0 +1,6 @@
+{
+  "value": "Extended color light (TRADFRI bulb E27 CWS 806lm)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

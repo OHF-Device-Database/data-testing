@@ -1,0 +1,6 @@
+{
+  "value": "Name: ASM1051E SATA 6Gb/s bridge, ASM1053E SATA 6Gb/s bridge, ASM1153 SATA 3Gb/s bridge, ASM1153E SATA 6Gb/s bridge",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "NVR channel",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

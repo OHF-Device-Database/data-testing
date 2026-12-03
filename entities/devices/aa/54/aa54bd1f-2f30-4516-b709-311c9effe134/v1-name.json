@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (EcoDim-Zigbee 3.0)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

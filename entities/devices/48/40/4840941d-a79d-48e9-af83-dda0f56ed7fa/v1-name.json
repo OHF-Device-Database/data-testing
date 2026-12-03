@@ -1,0 +1,6 @@
+{
+  "value": "Shutter SW with level control",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

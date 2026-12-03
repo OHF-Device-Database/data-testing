@@ -1,0 +1,6 @@
+{
+  "value": "USB",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

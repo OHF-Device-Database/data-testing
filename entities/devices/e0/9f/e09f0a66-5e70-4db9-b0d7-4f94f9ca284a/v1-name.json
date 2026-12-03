@@ -1,0 +1,6 @@
+{
+  "value": "Shelly Motion 2 (SHMOS-02)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

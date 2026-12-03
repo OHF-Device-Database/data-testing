@@ -1,0 +1,6 @@
+{
+  "value": "UpDownRollerShutter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

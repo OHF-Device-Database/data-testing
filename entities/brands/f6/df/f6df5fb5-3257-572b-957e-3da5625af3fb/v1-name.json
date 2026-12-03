@@ -1,0 +1,6 @@
+{
+  "value": "smartgateways",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

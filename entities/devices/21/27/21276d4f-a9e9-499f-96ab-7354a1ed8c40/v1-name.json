@@ -1,0 +1,6 @@
+{
+  "value": "MQTT Grid",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

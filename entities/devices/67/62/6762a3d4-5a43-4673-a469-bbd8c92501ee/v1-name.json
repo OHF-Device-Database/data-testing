@@ -1,0 +1,6 @@
+{
+  "value": "RGBBulb01UK",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

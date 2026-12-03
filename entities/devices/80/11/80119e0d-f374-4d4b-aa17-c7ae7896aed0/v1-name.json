@@ -1,0 +1,6 @@
+{
+  "value": "lumi.sensor_ht.agl02",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

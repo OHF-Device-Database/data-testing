@@ -1,0 +1,6 @@
+{
+  "value": "RemoteControl",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "SmartShunt 500A/50mV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

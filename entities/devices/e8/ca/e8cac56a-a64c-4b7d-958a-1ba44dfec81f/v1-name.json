@@ -1,0 +1,6 @@
+{
+  "value": "Set Top Box",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

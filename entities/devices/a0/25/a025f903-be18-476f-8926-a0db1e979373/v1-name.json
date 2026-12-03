@@ -1,0 +1,6 @@
+{
+  "value": "WaterHeatingSystem (DomesticHotWaterProduction)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

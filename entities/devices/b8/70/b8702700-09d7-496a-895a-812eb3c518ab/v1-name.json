@@ -1,0 +1,6 @@
+{
+  "value": "Hue Bridge (BSB003)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

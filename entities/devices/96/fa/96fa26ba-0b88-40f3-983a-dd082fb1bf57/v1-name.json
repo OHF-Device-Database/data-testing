@@ -1,0 +1,6 @@
+{
+  "value": "LIGHTIFY Dimming Switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

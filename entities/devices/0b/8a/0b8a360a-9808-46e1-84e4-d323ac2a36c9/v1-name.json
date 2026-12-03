@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Color US",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

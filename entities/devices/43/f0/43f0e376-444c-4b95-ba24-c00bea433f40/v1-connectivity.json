@@ -1,0 +1,10 @@
+{
+  "values": [
+    "zigbee",
+    "matter-over-thread",
+    "bluetooth-le"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

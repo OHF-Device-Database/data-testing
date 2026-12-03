@@ -1,0 +1,6 @@
+{
+  "value": "Double connectable switch,10A",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

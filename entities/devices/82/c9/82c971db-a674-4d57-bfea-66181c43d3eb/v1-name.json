@@ -1,0 +1,6 @@
+{
+  "value": "On/Off plug (Plug Value)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

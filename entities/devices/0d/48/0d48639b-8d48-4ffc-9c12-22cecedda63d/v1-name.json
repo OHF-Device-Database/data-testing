@@ -1,0 +1,6 @@
+{
+  "value": "artemisSmart-ecobee3_remote_sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

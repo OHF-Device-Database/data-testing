@@ -1,0 +1,6 @@
+{
+  "value": "On/Off light (LXN59-1S7LX1.0)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

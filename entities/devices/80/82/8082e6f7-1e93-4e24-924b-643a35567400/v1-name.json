@@ -1,0 +1,6 @@
+{
+  "value": "AirReceiver",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

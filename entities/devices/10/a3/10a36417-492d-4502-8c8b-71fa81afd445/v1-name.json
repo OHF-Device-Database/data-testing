@@ -1,0 +1,6 @@
+{
+  "value": "wemos_d1_mini32",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

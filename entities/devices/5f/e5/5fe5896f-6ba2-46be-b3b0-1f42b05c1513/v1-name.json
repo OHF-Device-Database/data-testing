@@ -1,0 +1,6 @@
+{
+  "value": "Squeezebox",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

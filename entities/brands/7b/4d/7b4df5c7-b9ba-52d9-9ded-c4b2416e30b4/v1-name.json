@@ -1,0 +1,6 @@
+{
+  "value": "Blink",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

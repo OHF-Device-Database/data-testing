@@ -1,0 +1,6 @@
+{
+  "value": "Hue white light (ZB-DL01)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

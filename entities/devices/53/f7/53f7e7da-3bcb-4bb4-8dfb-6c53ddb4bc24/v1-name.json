@@ -1,0 +1,6 @@
+{
+  "value": "BLU Remote Control ZB",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

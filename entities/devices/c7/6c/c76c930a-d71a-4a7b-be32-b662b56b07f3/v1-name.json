@@ -1,0 +1,6 @@
+{
+  "value": "P1 Meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

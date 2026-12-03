@@ -1,0 +1,6 @@
+{
+  "value": "ESP-TM2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

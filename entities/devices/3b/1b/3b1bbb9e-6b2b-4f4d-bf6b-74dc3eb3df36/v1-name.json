@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (B40 TW Z3)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

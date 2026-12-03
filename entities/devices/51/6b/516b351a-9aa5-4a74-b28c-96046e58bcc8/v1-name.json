@@ -1,0 +1,6 @@
+{
+  "value": "lumi.sensor_occupy.agl8",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

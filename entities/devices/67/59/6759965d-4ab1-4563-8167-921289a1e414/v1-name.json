@@ -1,0 +1,6 @@
+{
+  "value": "lumi.sensor_86sw2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

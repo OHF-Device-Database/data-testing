@@ -1,0 +1,6 @@
+{
+  "value": "Corsair Lighting Node Device (LEDSTRIP)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

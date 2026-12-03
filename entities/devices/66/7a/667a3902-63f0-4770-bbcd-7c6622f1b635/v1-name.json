@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (RB 249 T)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "BlueAir",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

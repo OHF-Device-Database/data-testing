@@ -1,0 +1,6 @@
+{
+  "value": "WarningDevice",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

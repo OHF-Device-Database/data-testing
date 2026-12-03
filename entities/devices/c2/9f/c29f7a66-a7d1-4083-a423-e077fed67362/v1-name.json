@@ -1,0 +1,6 @@
+{
+  "value": "ElectricitySensor (CumulativeElectricPowerConsumptionSensor)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Connected Contactor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

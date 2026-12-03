@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance panel (LTC016)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

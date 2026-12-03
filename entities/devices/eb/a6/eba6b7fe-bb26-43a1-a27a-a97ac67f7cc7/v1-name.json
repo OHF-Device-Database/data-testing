@@ -1,0 +1,6 @@
+{
+  "value": "Z-RELAY",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

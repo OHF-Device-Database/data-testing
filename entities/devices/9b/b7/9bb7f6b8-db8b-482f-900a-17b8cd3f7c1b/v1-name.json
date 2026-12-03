@@ -1,0 +1,6 @@
+{
+  "value": "Reolink Doorbell Battery",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

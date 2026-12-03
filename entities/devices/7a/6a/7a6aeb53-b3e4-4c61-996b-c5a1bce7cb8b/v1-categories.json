@@ -1,0 +1,10 @@
+{
+  "links": [
+    "entity:category:fan",
+    "entity:category:button-switch-and-control",
+    "entity:category:cover"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

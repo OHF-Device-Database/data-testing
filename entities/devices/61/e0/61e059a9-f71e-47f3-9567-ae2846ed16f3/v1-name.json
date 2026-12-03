@@ -1,0 +1,6 @@
+{
+  "value": "Athom RF IR Remote",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

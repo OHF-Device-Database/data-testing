@@ -1,0 +1,6 @@
+{
+  "value": "PLATFORMIO_NODEMCUV2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

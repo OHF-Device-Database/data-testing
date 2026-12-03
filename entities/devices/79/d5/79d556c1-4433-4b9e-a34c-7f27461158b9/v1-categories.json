@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:metering",
+    "entity:category:water-management"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

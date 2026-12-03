@@ -1,0 +1,6 @@
+{
+  "value": "Volkswagen offline",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

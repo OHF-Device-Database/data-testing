@@ -1,0 +1,6 @@
+{
+  "value": "lumi.weather",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

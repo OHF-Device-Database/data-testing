@@ -1,0 +1,6 @@
+{
+  "value": "Weather Station Display",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

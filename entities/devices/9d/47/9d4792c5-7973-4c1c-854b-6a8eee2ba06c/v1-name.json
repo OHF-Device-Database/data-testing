@@ -1,0 +1,6 @@
+{
+  "value": "Hue lightstrip outdoor (LST004)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

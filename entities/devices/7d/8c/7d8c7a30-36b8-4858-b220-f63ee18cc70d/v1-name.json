@@ -1,0 +1,6 @@
+{
+  "value": "Inverter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

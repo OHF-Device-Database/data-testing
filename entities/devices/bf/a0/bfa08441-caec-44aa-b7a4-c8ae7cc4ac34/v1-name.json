@@ -1,0 +1,6 @@
+{
+  "value": "IAM-T1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

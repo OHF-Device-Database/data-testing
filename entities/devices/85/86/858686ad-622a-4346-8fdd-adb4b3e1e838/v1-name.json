@@ -1,0 +1,6 @@
+{
+  "value": "Battery Circulator Fan",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

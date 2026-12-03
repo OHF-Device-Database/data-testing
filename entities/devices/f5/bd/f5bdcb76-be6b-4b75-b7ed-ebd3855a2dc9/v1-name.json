@@ -1,0 +1,6 @@
+{
+  "value": "DynamicTemperatureSensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

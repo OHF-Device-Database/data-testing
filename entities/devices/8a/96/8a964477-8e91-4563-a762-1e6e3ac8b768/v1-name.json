@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (P40S TW)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

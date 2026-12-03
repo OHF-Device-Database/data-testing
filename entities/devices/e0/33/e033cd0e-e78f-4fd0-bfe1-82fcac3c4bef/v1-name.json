@@ -1,0 +1,6 @@
+{
+  "value": "PUCK/DIMMER/1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

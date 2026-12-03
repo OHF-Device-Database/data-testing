@@ -1,0 +1,6 @@
+{
+  "value": "Touch Smart Lock",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

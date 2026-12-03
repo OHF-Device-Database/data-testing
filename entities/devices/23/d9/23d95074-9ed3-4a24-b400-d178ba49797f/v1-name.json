@@ -1,0 +1,6 @@
+{
+  "value": "PIR Motion Sensor v2.5",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

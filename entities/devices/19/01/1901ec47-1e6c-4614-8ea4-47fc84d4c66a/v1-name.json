@@ -1,0 +1,6 @@
+{
+  "value": "On/Off plug (SP 224)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

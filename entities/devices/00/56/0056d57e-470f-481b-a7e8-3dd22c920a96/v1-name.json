@@ -1,0 +1,6 @@
+{
+  "value": "MotionSensor (YS7804-UC)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

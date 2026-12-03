@@ -1,0 +1,6 @@
+{
+  "value": "ElevatedSensors",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

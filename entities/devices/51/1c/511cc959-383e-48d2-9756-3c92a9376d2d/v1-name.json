@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (TRADFRI bulb E27 WS opal 1000lm)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

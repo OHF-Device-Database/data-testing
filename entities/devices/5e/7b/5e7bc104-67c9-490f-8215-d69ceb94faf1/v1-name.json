@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (Dimmer-Switch-ZB3.0)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

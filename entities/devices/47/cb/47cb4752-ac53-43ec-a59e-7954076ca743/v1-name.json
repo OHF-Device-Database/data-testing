@@ -1,0 +1,6 @@
+{
+  "value": "Network Video Recorder",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

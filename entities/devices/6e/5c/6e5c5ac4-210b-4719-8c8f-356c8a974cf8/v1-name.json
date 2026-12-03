@@ -1,0 +1,6 @@
+{
+  "value": "CH/DIMMER/1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

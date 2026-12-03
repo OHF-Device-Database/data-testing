@@ -1,0 +1,6 @@
+{
+  "value": "Hue dimmer switch (RWL020)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

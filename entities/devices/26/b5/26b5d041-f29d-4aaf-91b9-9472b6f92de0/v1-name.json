@@ -1,0 +1,6 @@
+{
+  "value": "Portal HA Bridge",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

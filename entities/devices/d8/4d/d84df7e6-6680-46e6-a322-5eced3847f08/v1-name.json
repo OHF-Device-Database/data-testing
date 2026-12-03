@@ -1,0 +1,6 @@
+{
+  "value": "Power Monitoring Plug",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

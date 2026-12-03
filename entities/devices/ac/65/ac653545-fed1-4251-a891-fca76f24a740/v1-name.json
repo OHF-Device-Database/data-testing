@@ -1,0 +1,6 @@
+{
+  "value": "SMARTCAMERA",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

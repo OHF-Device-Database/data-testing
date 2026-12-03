@@ -1,0 +1,6 @@
+{
+  "value": "Smartnetz Gas Reader SCE",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

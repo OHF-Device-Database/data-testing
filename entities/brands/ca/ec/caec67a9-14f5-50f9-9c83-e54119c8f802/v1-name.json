@@ -1,0 +1,6 @@
+{
+  "value": "Control4",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

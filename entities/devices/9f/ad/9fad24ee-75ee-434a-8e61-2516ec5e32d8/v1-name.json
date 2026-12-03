@@ -1,0 +1,6 @@
+{
+  "value": "Home Assistant Yellow",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

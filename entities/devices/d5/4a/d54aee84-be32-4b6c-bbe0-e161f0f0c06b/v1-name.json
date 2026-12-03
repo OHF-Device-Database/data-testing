@@ -1,0 +1,6 @@
+{
+  "value": "Sengled Wi-Fi Smart Bulb",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

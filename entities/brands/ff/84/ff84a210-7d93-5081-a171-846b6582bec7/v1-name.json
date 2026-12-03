@@ -1,0 +1,6 @@
+{
+  "value": "Wi-Fi Lock",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

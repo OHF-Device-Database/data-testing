@@ -1,0 +1,6 @@
+{
+  "value": "Envoy-S Metered (with CT)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

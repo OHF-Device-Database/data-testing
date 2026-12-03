@@ -1,0 +1,6 @@
+{
+  "value": "Micro Smart Dimmer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

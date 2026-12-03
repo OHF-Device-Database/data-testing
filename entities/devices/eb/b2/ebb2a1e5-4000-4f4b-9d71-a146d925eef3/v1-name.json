@@ -1,0 +1,6 @@
+{
+  "value": "Sonoff MINIR2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

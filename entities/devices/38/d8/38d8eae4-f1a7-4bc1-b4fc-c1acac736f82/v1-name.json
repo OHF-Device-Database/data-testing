@@ -1,0 +1,6 @@
+{
+  "value": "deCONZ",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

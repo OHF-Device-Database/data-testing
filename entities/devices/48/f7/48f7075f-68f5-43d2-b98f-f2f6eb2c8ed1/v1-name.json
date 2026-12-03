@@ -1,0 +1,6 @@
+{
+  "value": "yeelink.light.ceiling4",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

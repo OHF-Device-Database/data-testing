@@ -1,0 +1,6 @@
+{
+  "value": "Smart TV (Android TV)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

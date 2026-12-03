@@ -1,0 +1,6 @@
+{
+  "value": "Air Quality Monitor (AEZME1X38KDRA)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

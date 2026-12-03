@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (Ceiling TW OSRAM)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "SmokeSensor-EF-3.0",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

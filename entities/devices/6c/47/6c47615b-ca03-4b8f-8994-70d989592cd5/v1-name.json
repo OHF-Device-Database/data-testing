@@ -1,0 +1,6 @@
+{
+  "value": "multiSensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

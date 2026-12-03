@@ -1,0 +1,6 @@
+{
+  "value": "2000VA",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

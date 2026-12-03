@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Round Path US",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "ecobee3 Smart",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

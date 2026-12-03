@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:camera",
+    "entity:category:doorbell"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

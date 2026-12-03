@@ -1,0 +1,6 @@
+{
+  "value": "Smart Home Weather station – outdoor module",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

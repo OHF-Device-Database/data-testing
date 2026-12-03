@@ -1,0 +1,6 @@
+{
+  "value": "Generator start/stop",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "ct_bulb",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

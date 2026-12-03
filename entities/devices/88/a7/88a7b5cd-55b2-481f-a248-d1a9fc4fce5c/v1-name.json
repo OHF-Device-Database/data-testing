@@ -1,0 +1,6 @@
+{
+  "value": "Philips TV DMR",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Gateway",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

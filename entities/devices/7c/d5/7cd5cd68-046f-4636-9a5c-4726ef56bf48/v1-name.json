@@ -1,0 +1,6 @@
+{
+  "value": "ExteriorHeatingSystem (DiscreteExteriorHeating)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

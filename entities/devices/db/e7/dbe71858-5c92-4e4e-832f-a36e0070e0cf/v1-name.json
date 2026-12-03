@@ -1,0 +1,6 @@
+{
+  "value": "LIFX PAR38 US",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

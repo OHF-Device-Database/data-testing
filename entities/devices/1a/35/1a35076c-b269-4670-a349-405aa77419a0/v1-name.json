@@ -1,0 +1,6 @@
+{
+  "value": "Works with Hue Switch (FOHSWITCH)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

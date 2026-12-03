@@ -1,0 +1,6 @@
+{
+  "value": "SingleSocket50AU",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

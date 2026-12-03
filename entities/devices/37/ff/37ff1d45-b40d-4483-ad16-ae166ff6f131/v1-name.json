@@ -1,0 +1,6 @@
+{
+  "value": "esp32-c6-zigbee-router",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

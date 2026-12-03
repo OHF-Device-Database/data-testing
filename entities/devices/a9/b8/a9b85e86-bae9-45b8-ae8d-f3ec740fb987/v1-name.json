@@ -1,0 +1,6 @@
+{
+  "value": "Sensirion SHT43 DB",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

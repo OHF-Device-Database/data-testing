@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (GUNNARP panel round)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

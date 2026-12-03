@@ -1,0 +1,6 @@
+{
+  "value": "Pytes battery",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

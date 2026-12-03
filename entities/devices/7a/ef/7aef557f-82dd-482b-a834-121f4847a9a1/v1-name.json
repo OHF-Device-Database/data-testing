@@ -1,0 +1,6 @@
+{
+  "value": "Connectable motor control,3A",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

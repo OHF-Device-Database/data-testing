@@ -1,0 +1,6 @@
+{
+  "value": "DIN power consumption module",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

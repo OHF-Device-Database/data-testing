@@ -1,0 +1,6 @@
+{
+  "value": "LIFX DL Colour 700lm",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

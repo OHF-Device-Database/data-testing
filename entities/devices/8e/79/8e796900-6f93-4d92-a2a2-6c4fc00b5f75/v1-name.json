@@ -1,0 +1,6 @@
+{
+  "value": "PIRSensor-EM",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

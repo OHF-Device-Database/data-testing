@@ -1,0 +1,6 @@
+{
+  "value": "LCD_S905D3_RANGE_NE97_US_24K",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

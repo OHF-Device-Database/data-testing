@@ -1,0 +1,6 @@
+{
+  "value": "Squeezebox Radio (baby)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

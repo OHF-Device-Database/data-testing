@@ -1,0 +1,6 @@
+{
+  "value": "PLATFORMIO_ESP01_1M",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

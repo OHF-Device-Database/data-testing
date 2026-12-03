@@ -1,0 +1,6 @@
+{
+  "value": "On/Off light",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "LIFX DL AU",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

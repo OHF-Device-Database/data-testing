@@ -1,0 +1,6 @@
+{
+  "value": "LED Light Bulb",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

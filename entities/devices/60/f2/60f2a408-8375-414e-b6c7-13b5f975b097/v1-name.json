@@ -1,0 +1,6 @@
+{
+  "value": "fronius-datamanager-card",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

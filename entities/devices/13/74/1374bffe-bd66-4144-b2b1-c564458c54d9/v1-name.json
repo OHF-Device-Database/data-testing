@@ -1,0 +1,6 @@
+{
+  "value": "Cable Outlet",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

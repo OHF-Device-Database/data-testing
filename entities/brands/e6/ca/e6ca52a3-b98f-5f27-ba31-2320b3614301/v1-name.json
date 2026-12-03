@@ -1,0 +1,6 @@
+{
+  "value": "Daikin",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

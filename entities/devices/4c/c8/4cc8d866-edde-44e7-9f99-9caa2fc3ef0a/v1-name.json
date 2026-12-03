@@ -1,0 +1,6 @@
+{
+  "value": "Downlight",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

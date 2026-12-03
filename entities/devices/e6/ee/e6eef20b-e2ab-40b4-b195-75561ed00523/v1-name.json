@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance candle",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

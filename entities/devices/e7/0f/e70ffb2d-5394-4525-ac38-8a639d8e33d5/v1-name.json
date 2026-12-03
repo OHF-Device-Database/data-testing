@@ -1,0 +1,6 @@
+{
+  "value": "OpenTherm Modulating Thermostat",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

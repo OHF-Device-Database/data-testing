@@ -1,0 +1,6 @@
+{
+  "value": "Alarm_SD_Device",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

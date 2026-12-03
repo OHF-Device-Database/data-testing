@@ -1,0 +1,6 @@
+{
+  "value": "Shelly 1PM (SHSW-PM)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

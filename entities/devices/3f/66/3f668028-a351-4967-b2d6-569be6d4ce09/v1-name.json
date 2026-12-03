@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (DS-Z-001DE)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

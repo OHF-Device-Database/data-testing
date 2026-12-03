@@ -1,0 +1,6 @@
+{
+  "value": "LCN-UPS",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

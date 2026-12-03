@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (SILVERGLANS IP44 LED driver)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

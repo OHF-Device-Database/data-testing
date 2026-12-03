@@ -1,0 +1,6 @@
+{
+  "value": "ecobee Smart Enhanced Thermostat",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

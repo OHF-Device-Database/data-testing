@@ -1,0 +1,6 @@
+{
+  "value": "CO2 Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

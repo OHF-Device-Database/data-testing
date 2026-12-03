@@ -1,0 +1,6 @@
+{
+  "value": "AlertMe",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

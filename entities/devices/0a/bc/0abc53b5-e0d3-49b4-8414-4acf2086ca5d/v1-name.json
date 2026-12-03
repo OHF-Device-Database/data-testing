@@ -1,0 +1,6 @@
+{
+  "value": "ONVIF_ICAMERA",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

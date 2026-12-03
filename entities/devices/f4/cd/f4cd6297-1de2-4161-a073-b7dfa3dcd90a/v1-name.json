@@ -1,0 +1,6 @@
+{
+  "value": "eMotion Air",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (TRADFRI transformer 30W)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "stickup_cam_mini_ptz_v1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

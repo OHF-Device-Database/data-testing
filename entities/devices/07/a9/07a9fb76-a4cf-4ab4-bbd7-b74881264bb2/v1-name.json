@@ -1,0 +1,6 @@
+{
+  "value": "On/Off light (FNB56-ZSW23HG1.1)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

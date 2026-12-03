@@ -1,0 +1,6 @@
+{
+  "value": "FT100",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

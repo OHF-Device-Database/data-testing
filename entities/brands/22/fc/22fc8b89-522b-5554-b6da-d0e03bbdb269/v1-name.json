@@ -1,0 +1,6 @@
+{
+  "value": "power42",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

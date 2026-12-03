@@ -1,0 +1,6 @@
+{
+  "value": "ZBT-Remote-ALL-RGBW",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Switcher Power Plug",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

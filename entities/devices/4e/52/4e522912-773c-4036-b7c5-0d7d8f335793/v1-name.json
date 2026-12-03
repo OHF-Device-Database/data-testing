@@ -1,0 +1,6 @@
+{
+  "value": "Smart-Wifi-Socket",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "CAMERA_360",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Alarm Panel",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

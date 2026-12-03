@@ -1,0 +1,6 @@
+{
+  "value": "Sonoff iFan03",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

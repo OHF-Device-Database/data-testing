@@ -1,0 +1,6 @@
+{
+  "value": "RRD-PRO (WallDimmer)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

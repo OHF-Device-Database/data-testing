@@ -1,0 +1,6 @@
+{
+  "value": "Battery Circulator Fan 2 Pro",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

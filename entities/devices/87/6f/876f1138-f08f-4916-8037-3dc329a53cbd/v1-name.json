@@ -1,0 +1,6 @@
+{
+  "value": "nodemcu",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

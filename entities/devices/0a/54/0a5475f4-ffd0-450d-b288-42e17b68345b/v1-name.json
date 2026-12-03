@@ -1,0 +1,6 @@
+{
+  "value": "Switcher Touch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

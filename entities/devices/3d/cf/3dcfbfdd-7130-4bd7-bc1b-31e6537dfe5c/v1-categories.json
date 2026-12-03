@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:monitoring",
+    "entity:category:cover"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

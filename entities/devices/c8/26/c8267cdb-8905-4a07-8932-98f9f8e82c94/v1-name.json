@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (FLS-CT)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

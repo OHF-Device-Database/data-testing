@@ -1,0 +1,6 @@
+{
+  "value": "QEMU HARDDISK",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "ChargeAmps",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

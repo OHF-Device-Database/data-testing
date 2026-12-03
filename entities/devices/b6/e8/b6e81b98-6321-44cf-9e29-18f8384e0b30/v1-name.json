@@ -1,0 +1,6 @@
+{
+  "value": "Hue color light (A10)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

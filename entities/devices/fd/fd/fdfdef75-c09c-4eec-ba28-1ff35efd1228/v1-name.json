@@ -1,0 +1,6 @@
+{
+  "value": "Hue outdoor spot",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

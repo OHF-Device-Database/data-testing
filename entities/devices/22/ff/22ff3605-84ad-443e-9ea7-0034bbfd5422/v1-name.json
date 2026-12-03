@@ -1,0 +1,6 @@
+{
+  "value": "RRD-8ANS-XX (WallSwitch)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

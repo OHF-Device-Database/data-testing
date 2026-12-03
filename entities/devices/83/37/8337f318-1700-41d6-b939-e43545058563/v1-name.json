@@ -1,0 +1,6 @@
+{
+  "value": "ScanWatch Light",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

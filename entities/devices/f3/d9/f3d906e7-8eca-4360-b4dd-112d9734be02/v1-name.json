@@ -1,0 +1,6 @@
+{
+  "value": "networkcamera",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

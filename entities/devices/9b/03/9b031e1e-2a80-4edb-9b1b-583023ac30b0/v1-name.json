@@ -1,0 +1,6 @@
+{
+  "value": "On/Off plug (PLUG OUTDOOR EU T)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

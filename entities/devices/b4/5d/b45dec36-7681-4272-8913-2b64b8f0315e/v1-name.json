@@ -1,0 +1,6 @@
+{
+  "value": "weather.v1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

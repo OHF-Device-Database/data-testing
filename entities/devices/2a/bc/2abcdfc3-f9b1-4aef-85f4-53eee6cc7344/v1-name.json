@@ -1,0 +1,6 @@
+{
+  "value": "PowerFailureAlarm (YS7106-UC)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "LCD_OV_WALL_16K",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

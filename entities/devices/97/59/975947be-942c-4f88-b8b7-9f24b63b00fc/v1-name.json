@@ -1,0 +1,6 @@
+{
+  "value": "MJ-SD01 Dimmer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

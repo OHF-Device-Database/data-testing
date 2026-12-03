@@ -1,0 +1,6 @@
+{
+  "value": "watermeterkit",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

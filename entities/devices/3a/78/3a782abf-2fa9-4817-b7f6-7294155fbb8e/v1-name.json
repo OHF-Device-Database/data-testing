@@ -1,0 +1,6 @@
+{
+  "value": "Linky Energy Sensor (CumulativeElectricPowerConsumptionSensor)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

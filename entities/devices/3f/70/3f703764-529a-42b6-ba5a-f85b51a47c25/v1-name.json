@@ -1,0 +1,6 @@
+{
+  "value": "HeatingSystem (NetatmoHeatingTemperatureInterface)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

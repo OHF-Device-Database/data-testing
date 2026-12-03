@@ -1,0 +1,6 @@
+{
+  "value": "Gateway (smile_open_therm)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

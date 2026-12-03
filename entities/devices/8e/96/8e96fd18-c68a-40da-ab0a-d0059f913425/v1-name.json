@@ -1,0 +1,6 @@
+{
+  "value": "MotionSensor-ZB3.0",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

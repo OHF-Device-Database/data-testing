@@ -1,0 +1,6 @@
+{
+  "value": "Zigbee 3 Light",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

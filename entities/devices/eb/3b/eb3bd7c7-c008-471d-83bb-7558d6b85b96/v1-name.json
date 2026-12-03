@@ -1,0 +1,6 @@
+{
+  "value": "Somfy Box",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

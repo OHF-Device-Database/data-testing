@@ -1,0 +1,6 @@
+{
+  "value": "Extended color light (TRADFRI bulb E12 CWS 450lm)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

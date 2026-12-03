@@ -1,0 +1,6 @@
+{
+  "value": "Hue Essential lamp",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

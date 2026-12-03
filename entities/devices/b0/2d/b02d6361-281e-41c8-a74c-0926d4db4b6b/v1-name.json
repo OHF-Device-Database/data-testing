@@ -1,0 +1,6 @@
+{
+  "value": "On/Off light (ROB_200-003-0)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

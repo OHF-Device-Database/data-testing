@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (HOMA1001)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

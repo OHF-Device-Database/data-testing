@@ -1,0 +1,6 @@
+{
+  "value": "Circulator Fan",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

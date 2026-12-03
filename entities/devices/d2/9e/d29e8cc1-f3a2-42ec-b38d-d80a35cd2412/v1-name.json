@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Downlight US",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

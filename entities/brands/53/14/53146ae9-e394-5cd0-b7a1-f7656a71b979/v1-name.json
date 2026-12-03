@@ -1,0 +1,6 @@
+{
+  "value": "SensorPush",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

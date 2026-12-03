@@ -1,0 +1,6 @@
+{
+  "value": "BLU RC Button 4 ZB",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

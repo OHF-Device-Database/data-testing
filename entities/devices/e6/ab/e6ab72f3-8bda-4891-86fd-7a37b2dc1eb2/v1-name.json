@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (GL-SD-001)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Streaming Stick",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

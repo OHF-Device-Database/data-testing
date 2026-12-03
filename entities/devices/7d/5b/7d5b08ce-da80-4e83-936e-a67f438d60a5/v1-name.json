@@ -1,0 +1,6 @@
+{
+  "value": "HARDDISK",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "ZHA",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

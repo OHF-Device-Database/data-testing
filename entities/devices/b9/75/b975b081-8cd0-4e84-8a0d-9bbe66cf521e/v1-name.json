@@ -1,0 +1,6 @@
+{
+  "value": "esp32-s2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

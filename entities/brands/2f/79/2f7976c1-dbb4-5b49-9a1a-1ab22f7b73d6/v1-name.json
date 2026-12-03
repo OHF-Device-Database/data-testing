@@ -1,0 +1,6 @@
+{
+  "value": "Agent",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

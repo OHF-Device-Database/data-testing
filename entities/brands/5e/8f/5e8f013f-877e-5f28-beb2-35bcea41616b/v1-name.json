@@ -1,0 +1,6 @@
+{
+  "value": "SmartHomeGuys",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

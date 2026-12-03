@@ -1,0 +1,6 @@
+{
+  "value": "LTV-TH2i Temp/Humidity Sensor with decimals",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

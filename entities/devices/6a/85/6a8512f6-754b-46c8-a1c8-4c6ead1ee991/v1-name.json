@@ -1,0 +1,6 @@
+{
+  "value": "Smart WiFi Garage Door Opener",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

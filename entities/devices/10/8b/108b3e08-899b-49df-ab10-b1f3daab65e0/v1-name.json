@@ -1,0 +1,6 @@
+{
+  "value": "Smart Water Valve (NeoWaterValve)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

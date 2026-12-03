@@ -1,0 +1,6 @@
+{
+  "value": "Chromecast (Android TV)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Friends of Hue Switch (FOHSWITCH)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

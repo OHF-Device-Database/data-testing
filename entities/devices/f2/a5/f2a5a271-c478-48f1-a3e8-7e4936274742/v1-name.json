@@ -1,0 +1,6 @@
+{
+  "value": "DONGLE_WF7500",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

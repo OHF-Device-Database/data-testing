@@ -1,0 +1,6 @@
+{
+  "value": "AI PTZ Precision (UVC AI PTZ Precision)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

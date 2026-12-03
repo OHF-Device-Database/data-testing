@@ -1,0 +1,6 @@
+{
+  "value": "lumi.vibration.agl01",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

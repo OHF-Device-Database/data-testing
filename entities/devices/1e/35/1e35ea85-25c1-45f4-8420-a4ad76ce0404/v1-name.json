@@ -1,0 +1,6 @@
+{
+  "value": "Hue filament bulb",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

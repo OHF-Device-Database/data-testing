@@ -1,0 +1,6 @@
+{
+  "value": "Phantom Keypad (PhantomKeypad)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

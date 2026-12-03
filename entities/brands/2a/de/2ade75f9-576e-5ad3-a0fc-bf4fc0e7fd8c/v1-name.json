@@ -1,0 +1,6 @@
+{
+  "value": "Smart Dim",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

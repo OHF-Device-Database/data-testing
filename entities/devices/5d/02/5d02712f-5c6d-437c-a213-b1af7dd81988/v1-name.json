@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance pendant",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

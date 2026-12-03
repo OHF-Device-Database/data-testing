@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (RS 226)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

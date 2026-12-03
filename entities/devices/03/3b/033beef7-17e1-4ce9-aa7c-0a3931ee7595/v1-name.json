@@ -1,0 +1,6 @@
+{
+  "value": "Doorbell Lite (UVC Doorbell Lite)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

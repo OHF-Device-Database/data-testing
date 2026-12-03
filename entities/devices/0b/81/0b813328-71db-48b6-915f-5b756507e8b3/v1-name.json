@@ -1,0 +1,6 @@
+{
+  "value": "SAC_RAC",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

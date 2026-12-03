@@ -1,0 +1,6 @@
+{
+  "value": "MOBILEALERTS-Gateway",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

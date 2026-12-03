@@ -1,0 +1,6 @@
+{
+  "value": "Shelly BLU Gateway",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

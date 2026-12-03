@@ -1,0 +1,6 @@
+{
+  "value": "QuinLED",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

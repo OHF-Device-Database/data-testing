@@ -1,0 +1,6 @@
+{
+  "value": "Hue white light (HK-DIM-A)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

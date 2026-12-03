@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (TRADFRI Driver 10W)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

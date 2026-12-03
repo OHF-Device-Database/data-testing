@@ -1,0 +1,6 @@
+{
+  "value": "Wallbox",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

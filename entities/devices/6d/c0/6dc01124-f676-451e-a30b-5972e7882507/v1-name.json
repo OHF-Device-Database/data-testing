@@ -1,0 +1,6 @@
+{
+  "value": "Microinverter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

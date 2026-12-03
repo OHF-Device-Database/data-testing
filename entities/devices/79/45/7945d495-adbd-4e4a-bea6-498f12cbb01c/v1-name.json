@@ -1,0 +1,6 @@
+{
+  "value": "vibration",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

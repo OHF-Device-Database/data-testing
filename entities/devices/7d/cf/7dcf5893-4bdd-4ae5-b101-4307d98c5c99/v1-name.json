@@ -1,0 +1,6 @@
+{
+  "value": "TV Box (Android TV)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "On/Off plug (INSPELNING Smart plug)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

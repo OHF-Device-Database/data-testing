@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI bulb E27 WS clear 950lm",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

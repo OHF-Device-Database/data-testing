@@ -1,0 +1,6 @@
+{
+  "value": "E3 FloorHeatingCircuitChannel",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

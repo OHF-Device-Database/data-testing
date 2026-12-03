@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (LWB010)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

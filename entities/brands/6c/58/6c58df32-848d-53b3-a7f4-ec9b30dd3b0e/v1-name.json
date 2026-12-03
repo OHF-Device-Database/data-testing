@@ -1,0 +1,6 @@
+{
+  "value": "Lutron",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

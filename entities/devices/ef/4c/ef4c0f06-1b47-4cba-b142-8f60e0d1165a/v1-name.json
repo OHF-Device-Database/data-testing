@@ -1,0 +1,6 @@
+{
+  "value": "Shelly BLU Gateway (SNGW-BT01)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

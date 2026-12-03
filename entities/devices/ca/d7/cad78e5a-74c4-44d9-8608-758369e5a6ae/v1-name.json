@@ -1,0 +1,6 @@
+{
+  "value": "Extended color light (Bulb white+color)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

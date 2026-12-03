@@ -1,0 +1,6 @@
+{
+  "value": "Hue color light (PCM002)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

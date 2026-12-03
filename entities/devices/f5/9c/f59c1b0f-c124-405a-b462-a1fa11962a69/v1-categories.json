@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:lighting",
+    "entity:category:cover"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

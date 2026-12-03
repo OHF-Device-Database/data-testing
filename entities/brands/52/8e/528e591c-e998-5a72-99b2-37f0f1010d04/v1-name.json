@@ -1,0 +1,6 @@
+{
+  "value": "Raspberry",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

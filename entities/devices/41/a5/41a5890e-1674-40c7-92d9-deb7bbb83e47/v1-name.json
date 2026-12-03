@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (TRADFRIbulbG125E27WSopal470lm)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

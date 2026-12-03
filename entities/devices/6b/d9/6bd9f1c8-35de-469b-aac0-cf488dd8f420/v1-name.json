@@ -1,0 +1,6 @@
+{
+  "value": "Extended color light (TRADFRI bulb GU10 CWS 380lm)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

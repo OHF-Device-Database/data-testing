@@ -1,0 +1,6 @@
+{
+  "value": "RCHTSENSOR",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

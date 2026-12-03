@@ -1,0 +1,6 @@
+{
+  "value": "Yale Smart Video Doorbell",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "outlet",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

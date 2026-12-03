@@ -1,0 +1,6 @@
+{
+  "value": "SOC001",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

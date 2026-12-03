@@ -1,0 +1,6 @@
+{
+  "value": "LED's LIGHT",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

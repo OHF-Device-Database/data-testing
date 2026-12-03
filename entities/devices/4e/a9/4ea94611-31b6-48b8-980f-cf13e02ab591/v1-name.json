@@ -1,0 +1,6 @@
+{
+  "value": "ORMANAS LED Strip",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

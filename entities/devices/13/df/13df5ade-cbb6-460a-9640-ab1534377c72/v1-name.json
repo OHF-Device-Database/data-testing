@@ -1,0 +1,6 @@
+{
+  "value": "Hue Play",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

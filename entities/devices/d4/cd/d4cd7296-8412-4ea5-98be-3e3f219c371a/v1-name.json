@@ -1,0 +1,6 @@
+{
+  "value": "Smart Wi-Fi Plug",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

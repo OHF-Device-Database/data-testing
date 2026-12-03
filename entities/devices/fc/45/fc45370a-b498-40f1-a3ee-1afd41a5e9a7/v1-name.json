@@ -1,0 +1,6 @@
+{
+  "value": "Indoor Cam (2nd Gen)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

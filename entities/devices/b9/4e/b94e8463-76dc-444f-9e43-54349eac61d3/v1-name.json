@@ -1,0 +1,6 @@
+{
+  "value": "Wi-Fi bridge",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

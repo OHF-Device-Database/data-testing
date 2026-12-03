@@ -1,0 +1,6 @@
+{
+  "value": "doorbell_oyster",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

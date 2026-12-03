@@ -1,0 +1,6 @@
+{
+  "value": "Extended color light (RGB-CCT)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "LeakSensor (YS7904-UC)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

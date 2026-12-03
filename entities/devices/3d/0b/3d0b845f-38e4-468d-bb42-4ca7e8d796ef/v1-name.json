@@ -1,0 +1,6 @@
+{
+  "value": "bluetooth-proxy",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

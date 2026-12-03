@@ -1,0 +1,6 @@
+{
+  "value": "Smart-UPS 1000",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

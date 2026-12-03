@@ -1,0 +1,6 @@
+{
+  "value": "DcEnergyMeter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

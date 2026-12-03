@@ -1,0 +1,6 @@
+{
+  "value": "Air Purifier",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

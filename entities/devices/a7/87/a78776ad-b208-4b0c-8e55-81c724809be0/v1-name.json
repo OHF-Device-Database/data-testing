@@ -1,0 +1,6 @@
+{
+  "value": "Meter Reader",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

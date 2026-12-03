@@ -1,0 +1,6 @@
+{
+  "value": "Telstra TV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

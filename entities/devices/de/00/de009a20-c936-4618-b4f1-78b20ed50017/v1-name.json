@@ -1,0 +1,6 @@
+{
+  "value": "DimmerHueSatOrCTLight",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

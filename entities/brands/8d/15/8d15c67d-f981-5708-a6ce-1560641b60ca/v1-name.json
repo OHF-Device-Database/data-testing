@@ -1,0 +1,6 @@
+{
+  "value": "ELK Products",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

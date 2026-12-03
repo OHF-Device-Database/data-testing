@@ -1,0 +1,6 @@
+{
+  "value": "DynamicHvacZone",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

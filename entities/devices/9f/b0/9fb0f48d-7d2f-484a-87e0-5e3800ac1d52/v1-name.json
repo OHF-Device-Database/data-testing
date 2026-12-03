@@ -1,0 +1,6 @@
+{
+  "value": "LIFX White 800 (High Voltage)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

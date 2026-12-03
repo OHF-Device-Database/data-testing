@@ -1,0 +1,6 @@
+{
+  "value": "Linky Energy Sensor (SomfyConfigurationTool)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "PARASOLL Door/Window Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Homevolt",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

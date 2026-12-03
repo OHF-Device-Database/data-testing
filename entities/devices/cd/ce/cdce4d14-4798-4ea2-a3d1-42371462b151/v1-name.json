@@ -1,0 +1,6 @@
+{
+  "value": "OnOff (DynamicOutlet)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Gas Meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

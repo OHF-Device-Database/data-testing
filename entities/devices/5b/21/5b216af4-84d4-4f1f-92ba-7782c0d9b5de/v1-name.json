@@ -1,0 +1,6 @@
+{
+  "value": "yeelink.light.color1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

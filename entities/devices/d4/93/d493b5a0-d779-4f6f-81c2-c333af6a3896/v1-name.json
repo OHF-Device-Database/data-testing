@@ -1,0 +1,6 @@
+{
+  "value": "Hue wall switch (on/off) (LOM014)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

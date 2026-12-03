@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI bulb E12 W op/ch 400lm",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "yeelink.light.strip6",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

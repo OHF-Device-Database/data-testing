@@ -1,0 +1,6 @@
+{
+  "value": "IPCamera",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

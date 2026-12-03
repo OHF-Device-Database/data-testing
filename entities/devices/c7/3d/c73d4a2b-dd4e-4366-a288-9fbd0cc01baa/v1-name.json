@@ -1,0 +1,6 @@
+{
+  "value": "T1 LED strip (lumi.light.acn132)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

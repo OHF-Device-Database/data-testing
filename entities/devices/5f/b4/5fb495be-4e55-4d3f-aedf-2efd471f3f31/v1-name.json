@@ -1,0 +1,6 @@
+{
+  "value": "AttributeSwitch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

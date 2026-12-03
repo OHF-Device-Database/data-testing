@@ -1,0 +1,6 @@
+{
+  "value": "lumi.sensor_magnet",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

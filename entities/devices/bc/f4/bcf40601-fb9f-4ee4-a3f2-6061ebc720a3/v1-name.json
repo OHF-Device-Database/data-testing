@@ -1,0 +1,6 @@
+{
+  "value": "ONVIF",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

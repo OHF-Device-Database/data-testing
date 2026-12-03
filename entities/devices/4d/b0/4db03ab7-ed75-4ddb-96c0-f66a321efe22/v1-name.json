@@ -1,0 +1,6 @@
+{
+  "value": "Ditance_Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

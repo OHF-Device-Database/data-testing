@@ -1,0 +1,6 @@
+{
+  "value": "DoorSensor (YS7706-UC)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

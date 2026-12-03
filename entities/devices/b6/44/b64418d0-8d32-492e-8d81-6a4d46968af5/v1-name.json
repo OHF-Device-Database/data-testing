@@ -1,0 +1,6 @@
+{
+  "value": "esphome",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

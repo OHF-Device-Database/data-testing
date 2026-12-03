@@ -1,0 +1,6 @@
+{
+  "value": "philips.light.bulb",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

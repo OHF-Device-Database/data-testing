@@ -1,0 +1,6 @@
+{
+  "value": "CAMERA_EYES",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

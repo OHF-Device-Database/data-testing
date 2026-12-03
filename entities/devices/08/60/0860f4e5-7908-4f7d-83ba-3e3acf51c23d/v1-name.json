@@ -1,0 +1,6 @@
+{
+  "value": "Reolink Floodlight PoE",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

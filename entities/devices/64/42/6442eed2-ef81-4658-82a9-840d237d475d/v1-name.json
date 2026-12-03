@@ -1,0 +1,6 @@
+{
+  "value": "IQ Meter Collar",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

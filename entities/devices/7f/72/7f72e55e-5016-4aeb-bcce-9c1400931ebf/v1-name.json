@@ -1,0 +1,6 @@
+{
+  "value": "BADRING Water Leakage Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

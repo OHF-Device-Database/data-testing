@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Round Spot US",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

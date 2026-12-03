@@ -1,0 +1,6 @@
+{
+  "value": "ARZ Z-Wave",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

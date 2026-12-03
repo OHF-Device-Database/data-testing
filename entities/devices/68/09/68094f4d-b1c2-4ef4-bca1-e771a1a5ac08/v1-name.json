@@ -1,0 +1,6 @@
+{
+  "value": "Aqualink Daemon",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

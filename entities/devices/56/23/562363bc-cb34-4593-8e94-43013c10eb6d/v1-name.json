@@ -1,0 +1,6 @@
+{
+  "value": "Telia box",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

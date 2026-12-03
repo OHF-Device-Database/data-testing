@@ -1,0 +1,6 @@
+{
+  "value": "Shelly switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

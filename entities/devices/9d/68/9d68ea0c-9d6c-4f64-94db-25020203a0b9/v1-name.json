@@ -1,0 +1,6 @@
+{
+  "value": "PWM Dimmer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

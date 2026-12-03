@@ -1,0 +1,6 @@
+{
+  "value": "Starlight Thermostat (ST1820)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

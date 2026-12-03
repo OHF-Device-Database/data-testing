@@ -1,0 +1,6 @@
+{
+  "value": "RollerShutter (PositionableRollerShutterWithLowSpeedManagement)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

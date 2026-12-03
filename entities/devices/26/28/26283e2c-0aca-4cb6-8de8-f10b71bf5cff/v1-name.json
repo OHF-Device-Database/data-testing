@@ -1,0 +1,6 @@
+{
+  "value": "FRITZ!Smart Thermo 302",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

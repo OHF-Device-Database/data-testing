@@ -1,0 +1,6 @@
+{
+  "value": "Chromecast HD",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

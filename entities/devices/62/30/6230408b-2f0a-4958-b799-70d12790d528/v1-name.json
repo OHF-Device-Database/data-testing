@@ -1,0 +1,6 @@
+{
+  "value": "SmokeAlarm (YS7A12-UC)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

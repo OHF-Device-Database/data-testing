@@ -1,0 +1,6 @@
+{
+  "value": "Camera (scout)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

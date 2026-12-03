@@ -1,0 +1,6 @@
+{
+  "value": "ESP32D0-MSW-T5",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

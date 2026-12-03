@@ -1,0 +1,6 @@
+{
+  "value": "lifx_mini",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

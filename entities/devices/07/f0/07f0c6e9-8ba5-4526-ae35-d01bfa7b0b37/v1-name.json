@@ -1,0 +1,6 @@
+{
+  "value": "PUMP-1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

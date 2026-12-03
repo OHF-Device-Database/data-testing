@@ -1,0 +1,6 @@
+{
+  "value": "esphome-jbd-bms",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

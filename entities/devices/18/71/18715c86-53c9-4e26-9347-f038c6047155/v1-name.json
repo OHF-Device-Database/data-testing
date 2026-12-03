@@ -1,0 +1,6 @@
+{
+  "value": "eGauge Energy Monitor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "BinarySensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Wi-Fi Watermeter (HWE-WTR)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

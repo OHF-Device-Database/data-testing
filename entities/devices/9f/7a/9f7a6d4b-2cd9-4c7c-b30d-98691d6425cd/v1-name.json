@@ -1,0 +1,6 @@
+{
+  "value": "Presence Sensor FP1E",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

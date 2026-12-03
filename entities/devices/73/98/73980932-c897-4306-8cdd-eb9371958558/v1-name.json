@@ -1,0 +1,6 @@
+{
+  "value": "lifx_beam",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

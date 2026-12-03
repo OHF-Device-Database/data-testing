@@ -1,0 +1,6 @@
+{
+  "value": "apolloSmart-thermostat",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

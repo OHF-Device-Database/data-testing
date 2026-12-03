@@ -1,0 +1,6 @@
+{
+  "value": "Hue tap dial switch (RDM002)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

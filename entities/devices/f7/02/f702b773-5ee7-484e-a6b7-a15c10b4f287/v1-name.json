@@ -1,0 +1,6 @@
+{
+  "value": "Evoke F3 with Bluetooth",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

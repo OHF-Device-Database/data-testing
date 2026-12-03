@@ -1,0 +1,6 @@
+{
+  "value": "Salt Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

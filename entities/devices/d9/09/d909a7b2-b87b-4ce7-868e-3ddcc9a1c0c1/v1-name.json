@@ -1,0 +1,6 @@
+{
+  "value": "Sonos Arc",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

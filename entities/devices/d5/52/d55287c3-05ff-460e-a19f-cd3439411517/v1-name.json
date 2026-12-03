@@ -1,0 +1,6 @@
+{
+  "value": "wt32-eth01",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

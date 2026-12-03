@@ -1,0 +1,6 @@
+{
+  "value": "TILT-ZWAVE2.5-ECO",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

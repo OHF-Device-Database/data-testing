@@ -1,0 +1,6 @@
+{
+  "value": "AggregateBatteries",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

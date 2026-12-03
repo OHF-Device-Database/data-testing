@@ -1,0 +1,6 @@
+{
+  "value": "AttributeSensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

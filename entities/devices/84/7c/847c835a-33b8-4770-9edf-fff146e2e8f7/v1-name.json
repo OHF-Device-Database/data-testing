@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance ceiling",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

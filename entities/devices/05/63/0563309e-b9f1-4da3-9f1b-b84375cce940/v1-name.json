@@ -1,0 +1,6 @@
+{
+  "value": "Tuya MCU",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

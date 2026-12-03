@@ -1,0 +1,6 @@
+{
+  "value": "External Disk 1.5TB",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

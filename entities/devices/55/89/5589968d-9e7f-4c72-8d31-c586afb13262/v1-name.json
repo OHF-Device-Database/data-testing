@@ -1,0 +1,6 @@
+{
+  "value": "Energy Meter VM-3P75CT",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

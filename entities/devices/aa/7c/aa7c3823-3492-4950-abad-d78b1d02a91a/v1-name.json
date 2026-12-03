@@ -1,0 +1,6 @@
+{
+  "value": "LIFX White",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

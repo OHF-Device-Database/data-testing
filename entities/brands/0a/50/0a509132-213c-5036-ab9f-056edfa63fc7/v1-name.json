@@ -1,0 +1,6 @@
+{
+  "value": "First Alert",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

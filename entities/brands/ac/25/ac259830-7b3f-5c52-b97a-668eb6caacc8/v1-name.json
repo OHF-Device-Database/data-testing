@@ -1,0 +1,6 @@
+{
+  "value": "Xiaomi Aqara",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

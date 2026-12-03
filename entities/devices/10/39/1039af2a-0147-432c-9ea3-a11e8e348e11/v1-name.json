@@ -1,0 +1,6 @@
+{
+  "value": "Water Detector",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

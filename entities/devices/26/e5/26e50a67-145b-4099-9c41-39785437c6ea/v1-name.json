@@ -1,0 +1,6 @@
+{
+  "value": "DynamicRollerShutter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

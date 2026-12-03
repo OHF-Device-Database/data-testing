@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (TRADFRI bulb E27 WS clear 806lm)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

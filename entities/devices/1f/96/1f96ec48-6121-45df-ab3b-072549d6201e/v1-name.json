@@ -1,0 +1,6 @@
+{
+  "value": "SmartSolar Charger MPPT 150/70 rev2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

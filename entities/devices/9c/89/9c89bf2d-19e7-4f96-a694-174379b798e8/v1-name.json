@@ -1,0 +1,6 @@
+{
+  "value": "Smart Thermostat",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

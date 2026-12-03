@@ -1,0 +1,6 @@
+{
+  "value": "Hue wall switch module (RDM004)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

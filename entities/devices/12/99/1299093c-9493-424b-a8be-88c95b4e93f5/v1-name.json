@@ -1,0 +1,6 @@
+{
+  "value": "SLZB-06*(Zigbee+Bluetooth)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Google Home",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

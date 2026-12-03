@@ -1,0 +1,6 @@
+{
+  "value": "SPIF30x Serial-ATA bridge",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

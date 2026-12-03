@@ -1,0 +1,6 @@
+{
+  "value": "SmartBatteryProtect",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

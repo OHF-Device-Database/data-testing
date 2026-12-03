@@ -1,0 +1,6 @@
+{
+  "value": "Floodlight Cam",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

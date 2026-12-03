@@ -1,0 +1,6 @@
+{
+  "value": "NEXENTRO Blinds Actuator",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

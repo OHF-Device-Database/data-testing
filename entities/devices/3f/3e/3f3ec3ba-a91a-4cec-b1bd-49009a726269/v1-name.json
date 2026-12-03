@@ -1,0 +1,6 @@
+{
+  "value": "IP_Webcam",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "WLAN-Adapter classic",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

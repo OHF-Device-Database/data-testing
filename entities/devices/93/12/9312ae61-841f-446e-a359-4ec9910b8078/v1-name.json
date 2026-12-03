@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (EGLO_ZM_TW)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "DimmerLight",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

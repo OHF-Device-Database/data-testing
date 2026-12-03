@@ -1,0 +1,6 @@
+{
+  "value": "Lock keypad",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

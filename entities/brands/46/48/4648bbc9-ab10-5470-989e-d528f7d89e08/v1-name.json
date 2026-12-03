@@ -1,0 +1,6 @@
+{
+  "value": "Sangean Radio",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

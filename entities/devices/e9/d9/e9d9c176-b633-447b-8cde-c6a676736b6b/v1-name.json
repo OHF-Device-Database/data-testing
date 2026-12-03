@@ -1,0 +1,6 @@
+{
+  "value": "solar",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

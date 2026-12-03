@@ -1,0 +1,6 @@
+{
+  "value": "RGB-CCT",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

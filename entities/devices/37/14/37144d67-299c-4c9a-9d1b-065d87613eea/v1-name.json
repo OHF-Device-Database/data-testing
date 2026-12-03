@@ -1,0 +1,6 @@
+{
+  "value": "KEYPAD001",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

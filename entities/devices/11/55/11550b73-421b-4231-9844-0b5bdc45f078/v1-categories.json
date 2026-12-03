@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:security-and-access-control",
+    "entity:category:doorbell"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

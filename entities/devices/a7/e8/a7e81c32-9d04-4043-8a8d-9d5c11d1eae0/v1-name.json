@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (HA-ZM12/24-mw2)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

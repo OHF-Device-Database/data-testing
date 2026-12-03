@@ -1,0 +1,6 @@
+{
+  "value": "Stick Up Cam",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

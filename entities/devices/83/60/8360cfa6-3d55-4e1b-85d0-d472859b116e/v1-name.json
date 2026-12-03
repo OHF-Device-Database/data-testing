@@ -1,0 +1,6 @@
+{
+  "value": "Camera (MyFoxSecurityCamera)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Cold Water Meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "value": "https://shelly.link/presence-gen4",
+  "source": {
+    "kind": "database",
+    "value": "csa"
+  }
+}

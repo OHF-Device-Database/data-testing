@@ -1,0 +1,6 @@
+{
+  "value": "RF_Bridge",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

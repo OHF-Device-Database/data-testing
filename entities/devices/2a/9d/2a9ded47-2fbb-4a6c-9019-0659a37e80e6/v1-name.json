@@ -1,0 +1,6 @@
+{
+  "value": "SOCKET",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

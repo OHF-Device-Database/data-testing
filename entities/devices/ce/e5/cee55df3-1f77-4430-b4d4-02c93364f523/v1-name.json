@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Z US",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

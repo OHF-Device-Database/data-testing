@@ -1,0 +1,6 @@
+{
+  "value": "Smart water valve (WaterValve)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (ZBT-CCTLight-M3500107)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "ON/OFF(2CH)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

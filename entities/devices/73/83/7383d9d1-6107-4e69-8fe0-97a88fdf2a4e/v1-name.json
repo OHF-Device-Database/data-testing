@@ -1,0 +1,6 @@
+{
+  "value": "SWITCH2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Color light (TRADFRI bulb E27 CWS opal 600lm)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

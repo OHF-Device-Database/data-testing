@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (TRADFRI bulb E27 WS globe 1055l)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

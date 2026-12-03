@@ -1,0 +1,6 @@
+{
+  "value": "WiFiCeilingSpeakerV2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

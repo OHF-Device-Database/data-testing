@@ -1,0 +1,6 @@
+{
+  "value": "OPNsense",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

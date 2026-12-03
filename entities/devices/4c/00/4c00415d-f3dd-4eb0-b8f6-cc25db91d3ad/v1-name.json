@@ -1,0 +1,6 @@
+{
+  "value": "ENE SMBus Device (GPU)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

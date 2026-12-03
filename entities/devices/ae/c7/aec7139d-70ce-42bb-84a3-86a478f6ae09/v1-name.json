@@ -1,0 +1,6 @@
+{
+  "value": "MQTT PV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

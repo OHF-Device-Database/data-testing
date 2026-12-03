@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (ZBT-ColorTemperature)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

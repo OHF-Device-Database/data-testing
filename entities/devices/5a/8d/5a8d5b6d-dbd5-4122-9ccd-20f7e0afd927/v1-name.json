@@ -1,0 +1,6 @@
+{
+  "value": "Relay",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

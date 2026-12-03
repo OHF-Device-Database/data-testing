@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Candle Color US",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

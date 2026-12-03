@@ -1,0 +1,6 @@
+{
+  "value": "Shelly Plug S (SHPLG-S)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

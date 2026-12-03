@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (K10-1230Z)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Wi-Fi kWh Meter 1-phase (SDM230-wifi)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

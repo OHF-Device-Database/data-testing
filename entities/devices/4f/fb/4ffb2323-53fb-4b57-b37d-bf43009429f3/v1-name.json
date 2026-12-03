@@ -1,0 +1,6 @@
+{
+  "value": "Roku Streambar",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

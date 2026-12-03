@@ -1,0 +1,6 @@
+{
+  "value": "stickup_cam_lunar",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

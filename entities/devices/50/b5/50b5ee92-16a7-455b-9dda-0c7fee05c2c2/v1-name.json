@@ -1,0 +1,6 @@
+{
+  "value": "Konnected Alarm Panel",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

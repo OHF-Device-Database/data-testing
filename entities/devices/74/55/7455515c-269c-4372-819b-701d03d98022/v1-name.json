@@ -1,0 +1,6 @@
+{
+  "value": "floodlight_pro",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

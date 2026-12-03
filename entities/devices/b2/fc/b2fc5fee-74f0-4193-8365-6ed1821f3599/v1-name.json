@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (TRADFRI bulb E27 WW 806lm)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

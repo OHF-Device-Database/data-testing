@@ -1,0 +1,6 @@
+{
+  "value": "Shutters central remote switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

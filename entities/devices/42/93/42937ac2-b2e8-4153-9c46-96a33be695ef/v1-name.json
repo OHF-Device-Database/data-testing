@@ -1,0 +1,6 @@
+{
+  "value": "Hue Akari downlight",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

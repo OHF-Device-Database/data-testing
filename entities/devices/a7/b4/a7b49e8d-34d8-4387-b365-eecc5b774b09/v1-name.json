@@ -1,0 +1,6 @@
+{
+  "value": "TWBulb01UK",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

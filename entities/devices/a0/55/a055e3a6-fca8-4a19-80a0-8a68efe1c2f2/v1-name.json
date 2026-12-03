@@ -1,0 +1,6 @@
+{
+  "value": "Relay Switch 2PM",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

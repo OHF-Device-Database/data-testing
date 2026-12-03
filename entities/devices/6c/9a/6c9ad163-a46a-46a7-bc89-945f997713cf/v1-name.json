@@ -1,0 +1,6 @@
+{
+  "value": "nikeSmart-thermostat",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

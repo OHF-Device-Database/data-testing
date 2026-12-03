@@ -1,0 +1,6 @@
+{
+  "value": "Extended color light (RGBW Lighting)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

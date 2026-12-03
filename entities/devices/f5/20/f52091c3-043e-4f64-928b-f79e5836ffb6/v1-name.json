@@ -1,0 +1,6 @@
+{
+  "value": "USW Aggregation",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "U-BOLT-PRO-ZWAVE",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Glass Break Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "KNYCKLAN Open/Close remote",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

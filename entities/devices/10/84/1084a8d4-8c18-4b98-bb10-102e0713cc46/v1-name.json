@@ -1,0 +1,6 @@
+{
+  "value": "Smart Valve",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

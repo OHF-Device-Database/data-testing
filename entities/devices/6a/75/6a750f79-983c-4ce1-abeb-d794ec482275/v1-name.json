@@ -1,0 +1,6 @@
+{
+  "value": "HeatingSystem (unknown)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

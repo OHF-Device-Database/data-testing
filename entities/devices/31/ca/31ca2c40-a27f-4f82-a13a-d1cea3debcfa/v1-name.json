@@ -1,0 +1,6 @@
+{
+  "value": "IoT Button V2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

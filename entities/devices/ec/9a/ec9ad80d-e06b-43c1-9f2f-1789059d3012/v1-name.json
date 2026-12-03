@@ -1,0 +1,6 @@
+{
+  "value": "Keypad Vision",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Public Weather station",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

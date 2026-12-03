@@ -1,0 +1,6 @@
+{
+  "value": "Pulse",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

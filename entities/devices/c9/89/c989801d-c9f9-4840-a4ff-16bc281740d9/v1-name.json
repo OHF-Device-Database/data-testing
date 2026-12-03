@@ -1,0 +1,6 @@
+{
+  "value": "Wind Speed Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

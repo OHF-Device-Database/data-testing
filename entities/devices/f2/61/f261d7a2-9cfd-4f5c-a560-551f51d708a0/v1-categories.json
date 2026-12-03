@@ -1,0 +1,10 @@
+{
+  "links": [
+    "entity:category:climate-control",
+    "entity:category:camera",
+    "entity:category:doorbell"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

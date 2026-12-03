@@ -1,0 +1,6 @@
+{
+  "value": "On/Off plug (tint smart power strip)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

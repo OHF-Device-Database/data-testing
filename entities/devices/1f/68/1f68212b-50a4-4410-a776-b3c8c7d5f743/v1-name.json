@@ -1,0 +1,6 @@
+{
+  "value": "SNZB-02D (TemperatureSensor)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

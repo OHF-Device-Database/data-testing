@@ -1,0 +1,6 @@
+{
+  "value": "LIFX NV BR30 1100lm (110)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

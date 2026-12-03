@@ -1,0 +1,6 @@
+{
+  "value": "LED WaterColors Light",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

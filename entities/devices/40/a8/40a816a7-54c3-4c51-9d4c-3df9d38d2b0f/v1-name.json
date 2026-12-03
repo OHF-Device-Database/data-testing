@@ -1,0 +1,6 @@
+{
+  "value": "SmartHomeDevice",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

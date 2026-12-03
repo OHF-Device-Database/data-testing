@@ -1,0 +1,6 @@
+{
+  "value": "UpDownSwingingShutter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

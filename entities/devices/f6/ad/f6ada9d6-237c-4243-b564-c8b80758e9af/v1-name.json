@@ -1,0 +1,6 @@
+{
+  "value": "LIFX A19 US",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

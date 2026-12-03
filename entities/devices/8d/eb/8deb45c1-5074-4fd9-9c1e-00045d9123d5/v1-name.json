@@ -1,0 +1,6 @@
+{
+  "value": "UpDownGarageDoorWithVentilationPosition",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "INDOOR",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

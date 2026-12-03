@@ -1,0 +1,6 @@
+{
+  "value": "Bar",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

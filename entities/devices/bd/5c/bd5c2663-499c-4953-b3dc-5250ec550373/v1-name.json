@@ -1,0 +1,6 @@
+{
+  "value": "On/Off light (SA-003-Zigbee)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

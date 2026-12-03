@@ -1,0 +1,6 @@
+{
+  "value": "NMEA-0183 GPS (ACM0)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

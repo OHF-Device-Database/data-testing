@@ -1,0 +1,6 @@
+{
+  "value": "FWBulb01",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

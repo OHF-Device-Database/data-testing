@@ -1,0 +1,6 @@
+{
+  "value": "ROTOR_HEAD",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

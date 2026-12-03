@@ -1,0 +1,6 @@
+{
+  "value": "Light switch with neutral",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Shutter (DynamicShutter)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

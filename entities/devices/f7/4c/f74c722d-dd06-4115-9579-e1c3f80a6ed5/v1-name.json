@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance spot (LTG005)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

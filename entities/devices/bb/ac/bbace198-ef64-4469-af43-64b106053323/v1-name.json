@@ -1,0 +1,6 @@
+{
+  "value": "Hue lightstrip (LCL009)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Schneider Electric",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

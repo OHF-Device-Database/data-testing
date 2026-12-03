@@ -1,0 +1,6 @@
+{
+  "value": "dimmerBox",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (RCL 240 T)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Tv Hub",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

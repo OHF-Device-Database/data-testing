@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (CLA60 TW OSRAM)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

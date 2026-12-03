@@ -1,0 +1,6 @@
+{
+  "value": "WiFi Dongle",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

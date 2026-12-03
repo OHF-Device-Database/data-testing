@@ -1,0 +1,6 @@
+{
+  "value": "CoreELEC",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Hue smart button (RDM005)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Normal meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "ESP32C3",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "HumanPresenceSensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "kWh Meter 1-phase (HWE-KWH1)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

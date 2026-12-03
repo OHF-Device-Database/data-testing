@@ -1,0 +1,6 @@
+{
+  "value": "Teltonika RUT2M",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

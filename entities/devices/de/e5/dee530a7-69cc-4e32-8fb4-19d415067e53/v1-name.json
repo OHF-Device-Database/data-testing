@@ -1,0 +1,6 @@
+{
+  "value": "tint smart power strip",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

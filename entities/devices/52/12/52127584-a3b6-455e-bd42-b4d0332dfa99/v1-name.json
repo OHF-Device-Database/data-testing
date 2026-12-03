@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance downlight",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

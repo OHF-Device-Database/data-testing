@@ -1,0 +1,6 @@
+{
+  "value": "DynamicLight",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

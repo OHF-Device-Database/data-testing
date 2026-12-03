@@ -1,0 +1,6 @@
+{
+  "value": "Air Conditioner",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

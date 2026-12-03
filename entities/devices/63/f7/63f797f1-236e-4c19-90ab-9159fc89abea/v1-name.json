@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (BDP3001)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

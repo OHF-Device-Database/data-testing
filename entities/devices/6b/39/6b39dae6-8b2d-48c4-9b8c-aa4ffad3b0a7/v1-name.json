@@ -1,0 +1,6 @@
+{
+  "value": "Withings Home",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

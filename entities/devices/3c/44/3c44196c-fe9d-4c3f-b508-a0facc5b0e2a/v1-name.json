@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (RS 227 T)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

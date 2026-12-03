@@ -1,0 +1,6 @@
+{
+  "value": "Audio Port",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

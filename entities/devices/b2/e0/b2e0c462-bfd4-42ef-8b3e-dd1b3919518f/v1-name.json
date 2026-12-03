@@ -1,0 +1,6 @@
+{
+  "value": "Sensirion SHT40 Gadget",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "p1reader",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

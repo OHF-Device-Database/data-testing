@@ -1,0 +1,6 @@
+{
+  "value": "Hue ambiance spot",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

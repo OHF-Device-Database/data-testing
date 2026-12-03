@@ -1,0 +1,6 @@
+{
+  "value": "HID UPS Battery",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "ENE SMBus Device (MOTHERBOARD)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

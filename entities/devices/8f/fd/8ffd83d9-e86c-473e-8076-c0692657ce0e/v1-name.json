@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (SURTE door WS 38x64)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

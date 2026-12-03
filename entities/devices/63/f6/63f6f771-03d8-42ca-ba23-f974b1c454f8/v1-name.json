@@ -1,0 +1,6 @@
+{
+  "value": "Google Nest Hub",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

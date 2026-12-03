@@ -1,0 +1,6 @@
+{
+  "value": "Smart Anemometer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

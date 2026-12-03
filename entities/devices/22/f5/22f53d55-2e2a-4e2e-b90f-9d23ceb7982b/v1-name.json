@@ -1,0 +1,6 @@
+{
+  "value": "VoiceBox",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

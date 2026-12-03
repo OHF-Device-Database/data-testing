@@ -1,0 +1,6 @@
+{
+  "value": "PLATFORMIO_D1_MINI",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

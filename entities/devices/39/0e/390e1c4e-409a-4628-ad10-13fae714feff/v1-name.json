@@ -1,0 +1,6 @@
+{
+  "value": "thermocontrol+e",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

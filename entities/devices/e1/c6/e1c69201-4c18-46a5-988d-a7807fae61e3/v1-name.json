@@ -1,0 +1,6 @@
+{
+  "value": "ZBT-DimmableLight",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

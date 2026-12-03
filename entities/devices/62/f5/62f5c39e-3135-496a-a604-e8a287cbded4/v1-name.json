@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Ceiling US",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

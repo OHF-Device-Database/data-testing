@@ -1,0 +1,6 @@
+{
+  "value": "ThermoTouch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

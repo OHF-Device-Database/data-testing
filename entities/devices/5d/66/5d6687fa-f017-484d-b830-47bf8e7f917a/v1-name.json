@@ -1,0 +1,6 @@
+{
+  "value": "Network Device",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

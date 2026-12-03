@@ -1,0 +1,6 @@
+{
+  "value": "ZigbeeRangeExtender",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

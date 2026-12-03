@@ -1,0 +1,6 @@
+{
+  "value": "Raspberry Pi Trading",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

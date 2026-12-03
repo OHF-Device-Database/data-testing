@@ -1,0 +1,6 @@
+{
+  "value": "DynamicScreen",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

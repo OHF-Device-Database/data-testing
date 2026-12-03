@@ -1,0 +1,6 @@
+{
+  "value": "Honeywell Home T9/T10 Thermostat",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

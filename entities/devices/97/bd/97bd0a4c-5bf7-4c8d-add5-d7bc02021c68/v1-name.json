@@ -1,0 +1,6 @@
+{
+  "value": "Air Purifier Table VOC",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "IoT-Adapter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

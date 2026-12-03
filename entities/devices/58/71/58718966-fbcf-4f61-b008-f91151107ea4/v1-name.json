@@ -1,0 +1,6 @@
+{
+  "value": "Sonos Beam",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

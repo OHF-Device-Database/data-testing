@@ -1,0 +1,6 @@
+{
+  "value": "Shelly Dimmer Gen4 US (S4DM-0A102US)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

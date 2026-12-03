@@ -1,0 +1,6 @@
+{
+  "value": "aqara.feeder.acn001",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

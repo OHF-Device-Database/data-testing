@@ -1,0 +1,6 @@
+{
+  "value": "ENERGY",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

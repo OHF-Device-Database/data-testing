@@ -1,0 +1,6 @@
+{
+  "value": "Hue Smart plug (LOM002)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

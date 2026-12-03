@@ -1,0 +1,6 @@
+{
+  "value": "PV inverter on output",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

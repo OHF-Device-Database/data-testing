@@ -1,0 +1,6 @@
+{
+  "value": "Bulb RGBCW (0x35)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

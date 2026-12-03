@@ -1,0 +1,6 @@
+{
+  "value": "smartnetz GASREADER",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

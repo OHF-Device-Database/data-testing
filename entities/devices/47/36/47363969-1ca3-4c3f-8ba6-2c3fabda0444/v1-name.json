@@ -1,0 +1,6 @@
+{
+  "value": "smoke",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "ElectricitySensor (DynamicElectricityConsumptionSensor)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

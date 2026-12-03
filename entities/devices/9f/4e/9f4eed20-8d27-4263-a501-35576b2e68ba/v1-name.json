@@ -1,0 +1,6 @@
+{
+  "value": "Dimmer (YS5707-UC)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

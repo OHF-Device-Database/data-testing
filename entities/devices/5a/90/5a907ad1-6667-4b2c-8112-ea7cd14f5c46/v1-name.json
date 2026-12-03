@@ -1,0 +1,6 @@
+{
+  "value": "motionEye",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

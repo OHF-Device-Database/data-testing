@@ -1,0 +1,6 @@
+{
+  "value": "eagle_indoor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

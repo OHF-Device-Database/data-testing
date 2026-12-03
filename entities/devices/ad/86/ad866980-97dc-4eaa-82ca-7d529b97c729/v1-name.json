@@ -1,0 +1,6 @@
+{
+  "value": "Connectable dimmer,3-200W,2-wire",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Secure battery camera (CMB001)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

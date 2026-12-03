@@ -1,0 +1,6 @@
+{
+  "value": "Watermeter (HWE-WTR)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

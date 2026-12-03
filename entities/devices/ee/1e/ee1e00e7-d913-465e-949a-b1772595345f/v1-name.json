@@ -1,0 +1,6 @@
+{
+  "value": "RuuviTag",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

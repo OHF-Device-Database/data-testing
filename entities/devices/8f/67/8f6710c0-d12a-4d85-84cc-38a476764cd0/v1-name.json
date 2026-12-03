@@ -1,0 +1,6 @@
+{
+  "value": "alarm-panel-pro",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

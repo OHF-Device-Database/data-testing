@@ -1,0 +1,6 @@
+{
+  "value": "Fire TV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

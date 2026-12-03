@@ -1,0 +1,6 @@
+{
+  "value": "Home Climate Panel",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "ENE SMBus Device (DRAM)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

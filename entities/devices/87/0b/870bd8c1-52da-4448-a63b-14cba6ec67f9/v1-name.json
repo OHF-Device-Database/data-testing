@@ -1,0 +1,6 @@
+{
+  "value": "ThermoZone",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

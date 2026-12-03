@@ -1,0 +1,6 @@
+{
+  "value": "Reolink Video Doorbell WiFi",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

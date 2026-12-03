@@ -1,0 +1,6 @@
+{
+  "value": "UniFi Network",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

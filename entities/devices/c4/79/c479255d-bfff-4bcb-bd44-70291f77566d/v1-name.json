@@ -1,0 +1,6 @@
+{
+  "value": "RGB",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI on/off switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Battery Doorbell",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "HC 12 Zones",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

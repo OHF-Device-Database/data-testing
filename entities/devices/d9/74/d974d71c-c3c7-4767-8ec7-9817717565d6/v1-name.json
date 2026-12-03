@@ -1,0 +1,6 @@
+{
+  "value": "lumi.sensor_switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

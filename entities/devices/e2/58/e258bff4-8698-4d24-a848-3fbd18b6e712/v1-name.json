@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (HK-ZD-CCT-A)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Blue Current",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

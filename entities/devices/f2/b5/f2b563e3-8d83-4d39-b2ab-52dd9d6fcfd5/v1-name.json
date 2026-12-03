@@ -1,0 +1,6 @@
+{
+  "value": "Virtual grid meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

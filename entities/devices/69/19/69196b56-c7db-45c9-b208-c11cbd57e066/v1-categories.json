@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:entertainment",
+    "entity:category:speaker"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Nuki smart lock 1.0/2.0",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

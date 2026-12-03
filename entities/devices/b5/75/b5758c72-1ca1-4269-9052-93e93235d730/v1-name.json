@@ -1,0 +1,6 @@
+{
+  "value": "HmIP Alarm Control Panel",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

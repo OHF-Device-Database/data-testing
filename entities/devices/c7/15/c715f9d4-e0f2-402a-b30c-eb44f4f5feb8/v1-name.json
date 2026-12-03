@@ -1,0 +1,6 @@
+{
+  "value": "Hue lightstrip",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

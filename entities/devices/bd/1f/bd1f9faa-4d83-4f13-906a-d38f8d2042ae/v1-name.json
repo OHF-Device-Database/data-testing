@@ -1,0 +1,6 @@
+{
+  "value": "Sleep Analyzer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

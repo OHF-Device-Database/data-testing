@@ -1,0 +1,6 @@
+{
+  "value": "BGH Smart TV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

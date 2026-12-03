@@ -1,0 +1,6 @@
+{
+  "value": "lumi.sensor_swit",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

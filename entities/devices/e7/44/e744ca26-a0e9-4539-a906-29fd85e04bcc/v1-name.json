@@ -1,0 +1,6 @@
+{
+  "value": "SMA Energy Meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

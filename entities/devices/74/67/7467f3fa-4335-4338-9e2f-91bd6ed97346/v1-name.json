@@ -1,0 +1,6 @@
+{
+  "value": "On/Off light (FNB56-SKT1JXN1.0)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Hue Flux gradient lightstrip",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

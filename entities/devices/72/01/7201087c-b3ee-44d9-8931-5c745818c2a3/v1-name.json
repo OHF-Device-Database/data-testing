@@ -1,0 +1,6 @@
+{
+  "value": "HeatingSystem (DynamicHvacZone)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

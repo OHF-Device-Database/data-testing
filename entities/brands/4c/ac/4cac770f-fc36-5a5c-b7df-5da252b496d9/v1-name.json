@@ -1,0 +1,6 @@
+{
+  "value": "Hikvision",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

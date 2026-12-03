@@ -1,0 +1,6 @@
+{
+  "value": "echo-s3r-satellite",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

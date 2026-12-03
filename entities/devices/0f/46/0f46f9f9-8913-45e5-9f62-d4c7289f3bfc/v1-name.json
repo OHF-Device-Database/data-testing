@@ -1,0 +1,6 @@
+{
+  "value": "On/Off light (ICZB-IW11SW)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

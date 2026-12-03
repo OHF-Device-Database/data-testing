@@ -1,0 +1,6 @@
+{
+  "value": "Hue go",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

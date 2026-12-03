@@ -1,0 +1,6 @@
+{
+  "value": "LiteAP GPS (LAP-GPS)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

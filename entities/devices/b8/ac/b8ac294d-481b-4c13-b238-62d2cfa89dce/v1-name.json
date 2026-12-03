@@ -1,0 +1,6 @@
+{
+  "value": "Belkin Smart Speaker",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

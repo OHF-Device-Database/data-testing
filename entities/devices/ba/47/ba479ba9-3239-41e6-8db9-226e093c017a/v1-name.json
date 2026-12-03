@@ -1,0 +1,6 @@
+{
+  "value": "Remote switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

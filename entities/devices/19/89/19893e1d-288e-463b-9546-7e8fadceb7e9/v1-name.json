@@ -1,0 +1,6 @@
+{
+  "value": "Mi Smart Speaker",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

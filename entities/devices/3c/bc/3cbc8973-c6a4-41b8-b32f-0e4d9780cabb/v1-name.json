@@ -1,0 +1,6 @@
+{
+  "value": "doorbell_portal",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

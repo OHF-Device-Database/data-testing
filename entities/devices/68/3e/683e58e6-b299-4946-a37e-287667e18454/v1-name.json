@@ -1,0 +1,6 @@
+{
+  "value": "OpenTherm Gateway",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "eagle_doorbell",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

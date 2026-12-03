@@ -1,0 +1,6 @@
+{
+  "value": "yeelink.light.lamp15",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

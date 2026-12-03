@@ -1,0 +1,6 @@
+{
+  "value": "Hue Smart button",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Honeywell Home Water Leak Detector",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "WaterSensor-EM",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

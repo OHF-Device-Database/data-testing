@@ -1,0 +1,6 @@
+{
+  "value": "HIKVISION IPC-T240H",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

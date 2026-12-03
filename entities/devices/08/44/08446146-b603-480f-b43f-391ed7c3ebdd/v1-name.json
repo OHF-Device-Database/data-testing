@@ -1,0 +1,6 @@
+{
+  "value": "Elgato Light Strip",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

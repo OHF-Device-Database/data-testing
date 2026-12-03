@@ -1,0 +1,6 @@
+{
+  "value": "Nuki opener",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

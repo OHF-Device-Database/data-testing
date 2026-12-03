@@ -1,0 +1,6 @@
+{
+  "value": "PRESENCE_SIMULATION_SERVICE",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

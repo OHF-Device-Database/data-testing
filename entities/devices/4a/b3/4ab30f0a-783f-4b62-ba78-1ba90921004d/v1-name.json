@@ -1,0 +1,6 @@
+{
+  "value": "BubbleUPnP Media Renderer (OpenHome)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

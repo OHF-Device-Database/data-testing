@@ -1,0 +1,6 @@
+{
+  "value": "HOMEPAD",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Repeater",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

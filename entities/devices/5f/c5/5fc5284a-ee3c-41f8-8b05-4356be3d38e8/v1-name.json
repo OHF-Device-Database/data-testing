@@ -1,0 +1,6 @@
+{
+  "value": "Shelly Presence Gen4 (S4SN-0U61X)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

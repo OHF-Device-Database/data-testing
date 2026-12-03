@@ -1,0 +1,6 @@
+{
+  "value": "Best USB Device",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

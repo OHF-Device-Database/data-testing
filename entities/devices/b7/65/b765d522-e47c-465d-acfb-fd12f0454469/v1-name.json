@@ -1,0 +1,6 @@
+{
+  "value": "On/Off light (tint Smart Switch)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

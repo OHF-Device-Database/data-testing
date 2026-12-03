@@ -1,0 +1,6 @@
+{
+  "value": "PD-15OUT (OutdoorPlugInSwitch)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

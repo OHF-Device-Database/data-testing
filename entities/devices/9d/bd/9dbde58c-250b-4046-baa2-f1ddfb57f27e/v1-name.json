@@ -1,0 +1,6 @@
+{
+  "value": "Remootio device",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

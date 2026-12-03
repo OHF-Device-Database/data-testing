@@ -1,0 +1,6 @@
+{
+  "value": "Teltonika",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

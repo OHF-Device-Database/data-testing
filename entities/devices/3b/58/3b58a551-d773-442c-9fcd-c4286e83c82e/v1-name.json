@@ -1,0 +1,6 @@
+{
+  "value": "lifx_switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

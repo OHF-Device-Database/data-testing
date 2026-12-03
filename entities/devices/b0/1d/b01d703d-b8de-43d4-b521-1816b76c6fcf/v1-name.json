@@ -1,0 +1,6 @@
+{
+  "value": "Indoor Cam",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

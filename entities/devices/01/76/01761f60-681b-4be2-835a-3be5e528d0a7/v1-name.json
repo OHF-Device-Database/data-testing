@@ -1,0 +1,6 @@
+{
+  "value": "NVIDIA Illumination RGB GPU Device (GPU)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

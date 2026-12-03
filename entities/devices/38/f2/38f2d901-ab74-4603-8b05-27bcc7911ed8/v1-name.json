@@ -1,0 +1,6 @@
+{
+  "value": "Controller RGB with MIC (0x08)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

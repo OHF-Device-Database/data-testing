@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Everyday Lightstrip",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

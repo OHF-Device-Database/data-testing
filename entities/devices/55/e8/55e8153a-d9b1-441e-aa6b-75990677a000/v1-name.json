@@ -1,0 +1,6 @@
+{
+  "value": "Home Assistant Voice PE",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

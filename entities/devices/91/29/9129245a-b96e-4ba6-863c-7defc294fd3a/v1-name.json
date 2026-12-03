@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

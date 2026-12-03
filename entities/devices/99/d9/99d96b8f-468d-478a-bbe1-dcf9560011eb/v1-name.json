@@ -1,0 +1,6 @@
+{
+  "value": "Reolink Argus PT",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

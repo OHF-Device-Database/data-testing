@@ -1,0 +1,6 @@
+{
+  "value": "Leak Detector",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

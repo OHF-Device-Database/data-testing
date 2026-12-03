@@ -1,0 +1,6 @@
+{
+  "value": "esphome-tesla-ble",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

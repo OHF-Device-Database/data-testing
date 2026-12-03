@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Tile",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

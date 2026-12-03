@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (Emotion)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Thomson Smart TV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

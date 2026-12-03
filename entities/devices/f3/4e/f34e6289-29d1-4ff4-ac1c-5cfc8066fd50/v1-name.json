@@ -1,0 +1,6 @@
+{
+  "value": "WoBulb",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

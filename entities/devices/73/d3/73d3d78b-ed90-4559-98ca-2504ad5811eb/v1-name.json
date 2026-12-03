@@ -1,0 +1,6 @@
+{
+  "value": "Shelly PM Mini Gen3",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

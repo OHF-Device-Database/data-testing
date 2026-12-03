@@ -1,0 +1,6 @@
+{
+  "value": "ESP32-D0WD-V3",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

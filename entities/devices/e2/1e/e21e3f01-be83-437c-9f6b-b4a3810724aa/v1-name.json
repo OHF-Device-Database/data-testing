@@ -1,0 +1,6 @@
+{
+  "value": "SolarCharger",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

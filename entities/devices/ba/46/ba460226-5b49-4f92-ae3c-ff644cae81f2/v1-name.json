@@ -1,0 +1,6 @@
+{
+  "value": "SMOKE_DETECTOR2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

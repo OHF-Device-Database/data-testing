@@ -1,0 +1,6 @@
+{
+  "value": "Light (DimmerHueSaturationLight)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

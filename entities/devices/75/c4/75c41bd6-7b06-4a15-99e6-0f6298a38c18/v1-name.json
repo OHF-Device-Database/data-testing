@@ -1,0 +1,6 @@
+{
+  "value": "Fronius Solar Battery",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Z-Wave Dimmer 400W",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

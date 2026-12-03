@@ -1,0 +1,6 @@
+{
+  "value": "NSPanel_HA_Blueprint",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

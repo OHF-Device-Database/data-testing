@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI Signal Repeater",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

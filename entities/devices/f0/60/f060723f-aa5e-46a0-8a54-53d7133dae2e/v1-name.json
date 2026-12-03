@@ -1,0 +1,6 @@
+{
+  "value": "Chromecast Audio",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

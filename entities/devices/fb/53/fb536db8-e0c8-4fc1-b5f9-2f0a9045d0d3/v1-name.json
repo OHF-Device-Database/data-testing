@@ -1,0 +1,6 @@
+{
+  "value": "ESP32-PICO-D4",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Grid meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

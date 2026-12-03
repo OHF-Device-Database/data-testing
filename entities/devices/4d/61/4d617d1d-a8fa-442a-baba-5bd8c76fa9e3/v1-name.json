@@ -1,0 +1,6 @@
+{
+  "value": "TRADFRI control outlet",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

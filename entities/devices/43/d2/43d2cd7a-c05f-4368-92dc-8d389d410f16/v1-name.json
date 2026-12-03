@@ -1,0 +1,6 @@
+{
+  "value": "ESP32-DevKit",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

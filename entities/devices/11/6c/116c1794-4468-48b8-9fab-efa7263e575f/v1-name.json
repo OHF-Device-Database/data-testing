@@ -1,0 +1,6 @@
+{
+  "value": "WoMeter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

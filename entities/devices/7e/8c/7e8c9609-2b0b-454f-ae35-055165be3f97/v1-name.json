@@ -1,0 +1,6 @@
+{
+  "value": "doorbell",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

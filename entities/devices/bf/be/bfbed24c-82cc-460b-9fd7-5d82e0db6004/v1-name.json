@@ -1,0 +1,6 @@
+{
+  "value": "LIFX+ (BR30)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

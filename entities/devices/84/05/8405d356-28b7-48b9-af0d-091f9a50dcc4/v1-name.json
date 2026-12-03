@@ -1,0 +1,6 @@
+{
+  "value": "Hue white light (Candeo Zigbee Dimmer)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

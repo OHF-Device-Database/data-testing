@@ -1,0 +1,6 @@
+{
+  "value": "LIFX BR30 Night Vision",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

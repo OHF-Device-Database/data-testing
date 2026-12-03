@@ -1,0 +1,6 @@
+{
+  "value": "Smart Body Analyzer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

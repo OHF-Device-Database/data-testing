@@ -1,0 +1,6 @@
+{
+  "value": "Offline UPS HID UPS",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

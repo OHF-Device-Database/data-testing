@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:power-and-energy",
+    "entity:category:metering"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "mmWave Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

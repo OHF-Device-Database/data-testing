@@ -1,0 +1,6 @@
+{
+  "value": "ErrorSensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

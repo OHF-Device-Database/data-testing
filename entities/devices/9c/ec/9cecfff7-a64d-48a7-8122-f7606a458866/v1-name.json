@@ -1,0 +1,6 @@
+{
+  "value": "HK-SL-RELAY-A",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

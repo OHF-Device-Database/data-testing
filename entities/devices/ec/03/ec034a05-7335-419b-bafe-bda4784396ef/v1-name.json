@@ -1,0 +1,6 @@
+{
+  "value": "Hue wall switch module",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

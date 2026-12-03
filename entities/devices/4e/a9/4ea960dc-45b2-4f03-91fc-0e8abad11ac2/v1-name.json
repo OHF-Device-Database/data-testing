@@ -1,0 +1,6 @@
+{
+  "value": "doorbell_v4",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

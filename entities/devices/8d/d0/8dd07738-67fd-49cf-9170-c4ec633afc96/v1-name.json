@@ -1,0 +1,6 @@
+{
+  "value": "Nest Wifi point",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

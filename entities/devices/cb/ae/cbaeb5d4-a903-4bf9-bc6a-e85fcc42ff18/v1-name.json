@@ -1,0 +1,6 @@
+{
+  "value": "LIFX Mini Color",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

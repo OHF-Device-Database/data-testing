@@ -1,0 +1,6 @@
+{
+  "value": "Roomba",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

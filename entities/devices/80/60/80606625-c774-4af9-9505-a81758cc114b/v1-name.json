@@ -1,0 +1,6 @@
+{
+  "value": "Shelly 3EM (SHEM-3)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Radio Thermostats",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

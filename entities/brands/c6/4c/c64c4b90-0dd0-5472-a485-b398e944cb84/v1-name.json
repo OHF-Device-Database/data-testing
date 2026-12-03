@@ -1,0 +1,6 @@
+{
+  "value": "WLED",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

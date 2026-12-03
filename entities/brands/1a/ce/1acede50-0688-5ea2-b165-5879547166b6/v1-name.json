@@ -1,0 +1,6 @@
+{
+  "value": "cisco",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

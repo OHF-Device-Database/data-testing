@@ -1,0 +1,6 @@
+{
+  "value": "GW5000-DNS-30",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

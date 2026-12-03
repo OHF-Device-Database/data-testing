@@ -1,0 +1,6 @@
+{
+  "value": "Connected Ecometer",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

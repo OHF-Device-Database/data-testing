@@ -1,0 +1,6 @@
+{
+  "value": "Reolink Duo WiFi",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

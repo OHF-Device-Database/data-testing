@@ -1,0 +1,6 @@
+{
+  "value": "Reolink Chime",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

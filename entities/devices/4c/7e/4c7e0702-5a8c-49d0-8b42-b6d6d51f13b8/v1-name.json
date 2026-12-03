@@ -1,0 +1,6 @@
+{
+  "value": "Color temperature light (BY 178 T)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

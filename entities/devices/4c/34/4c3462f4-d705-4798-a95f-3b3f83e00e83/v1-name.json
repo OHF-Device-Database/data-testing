@@ -1,0 +1,6 @@
+{
+  "value": "Smarther with Netatmo",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

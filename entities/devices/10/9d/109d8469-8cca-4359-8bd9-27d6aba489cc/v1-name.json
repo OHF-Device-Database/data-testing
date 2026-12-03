@@ -1,0 +1,6 @@
+{
+  "value": "AuxSwitch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Athom Power Monitoring Plug",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

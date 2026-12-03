@@ -1,0 +1,6 @@
+{
+  "value": "Generic UP Device",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

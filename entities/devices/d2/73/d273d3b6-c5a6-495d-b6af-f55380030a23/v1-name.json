@@ -1,0 +1,6 @@
+{
+  "value": "IPTV",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

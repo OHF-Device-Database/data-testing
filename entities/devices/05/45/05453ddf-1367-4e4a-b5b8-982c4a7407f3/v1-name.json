@@ -1,0 +1,6 @@
+{
+  "value": "stromleser.one",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

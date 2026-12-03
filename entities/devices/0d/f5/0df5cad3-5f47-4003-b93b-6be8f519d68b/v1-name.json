@@ -1,0 +1,6 @@
+{
+  "value": "Hue Flux strip light",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

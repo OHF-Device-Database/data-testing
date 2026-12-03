@@ -1,0 +1,6 @@
+{
+  "value": "Smart Indoor Air Quality Monitor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Rain 2.0 Sensor",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

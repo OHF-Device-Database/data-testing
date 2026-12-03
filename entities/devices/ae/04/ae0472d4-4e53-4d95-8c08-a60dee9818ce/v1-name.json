@@ -1,0 +1,6 @@
+{
+  "value": "FilterPump",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

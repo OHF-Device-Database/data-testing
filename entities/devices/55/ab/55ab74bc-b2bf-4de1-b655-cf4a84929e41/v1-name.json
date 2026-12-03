@@ -1,0 +1,6 @@
+{
+  "value": "Color light (Gardenspot RGB)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

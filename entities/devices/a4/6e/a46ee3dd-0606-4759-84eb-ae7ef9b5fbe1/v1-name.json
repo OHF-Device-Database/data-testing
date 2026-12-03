@@ -1,0 +1,6 @@
+{
+  "value": "Smart Meter 63A",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

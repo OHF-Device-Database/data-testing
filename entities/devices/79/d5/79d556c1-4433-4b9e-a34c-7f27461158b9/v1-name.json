@@ -1,0 +1,6 @@
+{
+  "value": "Power Meter",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

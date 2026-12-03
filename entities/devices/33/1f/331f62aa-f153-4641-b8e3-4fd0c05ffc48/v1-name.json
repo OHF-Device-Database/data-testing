@@ -1,0 +1,6 @@
+{
+  "value": "Dimmable light (Connected A-19 60W Equivalent)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

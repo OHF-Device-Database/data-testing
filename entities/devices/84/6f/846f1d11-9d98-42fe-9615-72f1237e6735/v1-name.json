@@ -1,0 +1,6 @@
+{
+  "value": "WaterDepthSensor (YS7905-UC)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

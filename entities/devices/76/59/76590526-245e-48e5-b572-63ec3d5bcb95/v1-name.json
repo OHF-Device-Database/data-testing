@@ -1,0 +1,6 @@
+{
+  "value": "Hue Gradient lightstrip",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

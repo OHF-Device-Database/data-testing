@@ -1,0 +1,6 @@
+{
+  "value": "ecobee Si Smart Thermostat",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

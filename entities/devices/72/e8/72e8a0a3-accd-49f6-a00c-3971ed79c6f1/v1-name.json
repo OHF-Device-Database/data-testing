@@ -1,0 +1,6 @@
+{
+  "value": "CAN-SMARTBMS-BAT",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

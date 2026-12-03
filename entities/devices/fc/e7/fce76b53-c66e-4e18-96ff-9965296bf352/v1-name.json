@@ -1,0 +1,6 @@
+{
+  "value": "pi",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

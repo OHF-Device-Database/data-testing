@@ -1,0 +1,6 @@
+{
+  "value": "SimpliSafe",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

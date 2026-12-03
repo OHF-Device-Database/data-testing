@@ -1,0 +1,6 @@
+{
+  "value": "Hue Bridge 2nd Gen (BSB002)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

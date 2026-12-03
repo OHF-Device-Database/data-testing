@@ -1,0 +1,6 @@
+{
+  "value": "Hue lightstrip plus (LST002)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

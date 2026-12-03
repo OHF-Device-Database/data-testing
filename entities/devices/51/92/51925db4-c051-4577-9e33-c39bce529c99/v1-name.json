@@ -1,0 +1,6 @@
+{
+  "value": "Pico Switch",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

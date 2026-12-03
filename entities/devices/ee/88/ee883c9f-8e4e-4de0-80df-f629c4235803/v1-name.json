@@ -1,0 +1,6 @@
+{
+  "value": "DS3615xs",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

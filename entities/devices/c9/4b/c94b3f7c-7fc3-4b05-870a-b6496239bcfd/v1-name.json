@@ -1,0 +1,6 @@
+{
+  "value": "SILENT_CONNECT",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "value": "Secure wired doorbell camera (CMW003)",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

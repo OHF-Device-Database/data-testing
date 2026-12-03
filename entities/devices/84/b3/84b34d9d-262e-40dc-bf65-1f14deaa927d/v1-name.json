@@ -1,0 +1,6 @@
+{
+  "value": "DWZWAVE2",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

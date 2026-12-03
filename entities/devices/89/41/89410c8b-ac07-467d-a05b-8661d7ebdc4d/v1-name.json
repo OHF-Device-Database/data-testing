@@ -1,0 +1,6 @@
+{
+  "value": "Smart Load Shedder",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}

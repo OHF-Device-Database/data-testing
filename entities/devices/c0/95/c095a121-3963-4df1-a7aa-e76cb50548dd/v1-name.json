@@ -1,0 +1,6 @@
+{
+  "value": "lumi.sensor_wleak.aq1",
+  "source": {
+    "kind": "ha-telemetry"
+  }
+}
