@@ -1,6 +1,6 @@
 {
-  "value": "lumi.sensor_magnet.aq2",
+  "value": "Aqara Door and Window Sensor",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community"
   }
 }
