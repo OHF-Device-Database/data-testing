@@ -1,9 +1,8 @@
 {
   "links": [
-    "entity:category:entertainment",
-    "entity:category:speaker"
+    "entity:category:entertainment"
   ],
   "source": {
-    "kind": "inferred"
+    "kind": "community"
   }
 }
