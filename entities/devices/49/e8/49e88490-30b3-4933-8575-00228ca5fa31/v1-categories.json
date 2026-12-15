@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:environment-sensor"
+  ],
+  "source": {
+    "kind": "community",
+    "url": "https://zigbee.blakadder.com/Aqara_WSDCGQ11LM.html"
+  }
+}
