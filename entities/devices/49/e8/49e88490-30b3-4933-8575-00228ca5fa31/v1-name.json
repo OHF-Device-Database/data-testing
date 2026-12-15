@@ -1,6 +1,7 @@
 {
-  "value": "lumi.weather",
+  "value": "WSDCGQ11LM",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community",
+    "url": "https://zigbee.blakadder.com/Aqara_WSDCGQ11LM.html"
   }
 }
