@@ -1,6 +1,6 @@
 {
-  "value": "lumi.sensor_wleak.aq1",
+  "value": "Water Leak Sensor",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community"
   }
 }
