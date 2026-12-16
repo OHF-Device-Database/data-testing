@@ -1,6 +1,7 @@
 {
-  "value": "Remote Control N2",
+  "value": "STYRBAR Remote Control (E2001)",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community",
+    "url": "https://www.ikea.com/es/en/p/styrbar-remote-control-smart-white-30488363/"
   }
 }
