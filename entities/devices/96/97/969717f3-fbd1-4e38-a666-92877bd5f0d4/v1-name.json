@@ -1,6 +1,7 @@
 {
-  "value": "HHCCJCY01",
+  "value": "MiFlora Plant Sensor (HHCCJCY01)",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community",
+    "url": "https://smarthomescene.com/reviews/xiaomi-miflora-plant-sensor-tuya-version-hhccjcy10-review/"
   }
 }
