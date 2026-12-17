@@ -1,6 +1,7 @@
 {
-  "value": "lumi.remote.b1acn01",
+  "value": "Aqara Wireless Mini Switch",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community",
+    "url": "https://xiaomihive.com/mijia/lumi.remote.b1acn01/"
   }
 }
