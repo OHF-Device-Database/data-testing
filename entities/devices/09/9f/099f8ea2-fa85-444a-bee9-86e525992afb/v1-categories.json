@@ -1,8 +1,8 @@
 {
   "links": [
-    "entity:category:ink-printer"
+    "entity:category:printing"
   ],
   "source": {
-    "kind": "inferred"
+    "kind": "community"
   }
 }
