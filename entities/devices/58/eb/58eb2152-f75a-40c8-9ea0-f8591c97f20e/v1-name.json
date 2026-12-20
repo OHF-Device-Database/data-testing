@@ -1,6 +1,6 @@
 {
-  "value": "Chromecast",
+  "value": "DNM! Testing",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community"
   }
 }
