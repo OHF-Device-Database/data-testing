@@ -1,9 +1,10 @@
 {
   "links": [
     "entity:category:networking",
-    "entity:category:device-tracker"
+    "entity:category:device-tracker",
+    "entity:category:router"
   ],
   "source": {
-    "kind": "inferred"
+    "kind": "community"
   }
 }
