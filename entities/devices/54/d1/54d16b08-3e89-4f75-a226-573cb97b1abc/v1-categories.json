@@ -1,0 +1,9 @@
+{
+  "links": [
+    "entity:category:power-and-energy",
+    "entity:category:plug-and-outlet"
+  ],
+  "source": {
+    "kind": "community"
+  }
+}
